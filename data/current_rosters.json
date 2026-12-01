@@ -1,0 +1,4844 @@
+{
+"season": "2026-27",
+"teams": {
+"ATL": [
+{
+"name": "Aaron Wiggins",
+"pos": "guard",
+"ht": "6-5",
+"wt": "190",
+"born": "1999",
+"place": "Greensboro, NC",
+"college": "Maryland"
+},
+{
+"name": "Asa Newell",
+"pos": "forward",
+"ht": "6-11",
+"wt": "224",
+"born": "2005",
+"place": "Destin, FL",
+"college": "Georgia"
+},
+{
+"name": "CJ McCollum",
+"pos": "guard",
+"ht": "6-3",
+"wt": "190",
+"born": "1991",
+"place": "Canton, OH",
+"college": "Lehigh"
+},
+{
+"name": "Corey Kispert",
+"pos": "forward",
+"ht": "6-6",
+"wt": "224",
+"born": "1999",
+"place": "Edmonds, WA",
+"college": "Gonzaga"
+},
+{
+"name": "Dorian Finney-Smith",
+"pos": "forward",
+"ht": "6-7",
+"wt": "220",
+"born": "1993",
+"place": "Portsmouth, VA",
+"college": "Florida"
+},
+{
+"name": "Dyson Daniels",
+"pos": "guard",
+"ht": "6-7",
+"wt": "199",
+"born": "2003",
+"place": "Bendigo, VIC",
+"college": ""
+},
+{
+"name": "Henri Veesaar",
+"pos": "center",
+"ht": "7-0",
+"wt": "227",
+"born": "2004",
+"place": "Tallin, Estonia",
+"college": "North Carolina"
+},
+{
+"name": "Jalen Johnson",
+"pos": "forward",
+"ht": "6-8",
+"wt": "219",
+"born": "2001",
+"place": "Milwaukee, WI",
+"college": "Duke"
+},
+{
+"name": "Jalen Wilson",
+"pos": "forward",
+"ht": "6-6",
+"wt": "220",
+"born": "2000",
+"place": "Denton, TX",
+"college": "Kansas"
+},
+{
+"name": "Jock Landale",
+"pos": "center",
+"ht": "6-11",
+"wt": "255",
+"born": "1995",
+"place": "E Malvern, VIC",
+"college": "Saint Mary's"
+},
+{
+"name": "Kingston Flemings",
+"pos": "guard",
+"ht": "6-3",
+"wt": "183",
+"born": "2007",
+"place": "San Antonio, TX",
+"college": "Houston"
+},
+{
+"name": "Luguentz Dort",
+"pos": "guard",
+"ht": "6-4",
+"wt": "220",
+"born": "1999",
+"place": "Montreal, PQ",
+"college": "Arizona State"
+},
+{
+"name": "Mouhamed Gueye",
+"pos": "forward",
+"ht": "6-11",
+"wt": "210",
+"born": "2002",
+"place": "Dakar, Senegal",
+"college": "Washington State"
+},
+{
+"name": "Nickeil Alexander-Walker",
+"pos": "guard",
+"ht": "6-5",
+"wt": "205",
+"born": "1998",
+"place": "Toronto, ON",
+"college": "Virginia Tech"
+},
+{
+"name": "Onyeka Okongwu",
+"pos": "forward",
+"ht": "6-10",
+"wt": "240",
+"born": "2000",
+"place": "Chino, CA",
+"college": "USC"
+},
+{
+"name": "Rafael Castro",
+"pos": "forward",
+"ht": "6-9",
+"wt": "224",
+"born": "2003",
+"place": "Dover, NJ",
+"college": "George Washington"
+},
+{
+"name": "RayJ Dennis",
+"pos": "guard",
+"ht": "6-2",
+"wt": "180",
+"born": "2001",
+"place": "Plainfield, IL",
+"college": "Baylor"
+},
+{
+"name": "Zuby Ejiofor",
+"pos": "forward",
+"ht": "6-8",
+"wt": "245",
+"born": "2004",
+"place": "Garland, TX",
+"college": "St. John's"
+}
+],
+"BKN": [
+{
+"name": "Ben Saraf",
+"pos": "guard",
+"ht": "6-6",
+"wt": "200",
+"born": "2006",
+"place": "",
+"college": ""
+},
+{
+"name": "Chaney Johnson",
+"pos": "forward",
+"ht": "6-8",
+"wt": "225",
+"born": "2002",
+"place": "Alabaster, AL",
+"college": "Auburn"
+},
+{
+"name": "Danny Wolf",
+"pos": "forward",
+"ht": "6-11",
+"wt": "250",
+"born": "2004",
+"place": "Glencoe, IL",
+"college": "Michigan"
+},
+{
+"name": "Day'Ron Sharpe",
+"pos": "center",
+"ht": "6-10",
+"wt": "265",
+"born": "2001",
+"place": "Greenville, NC",
+"college": "North Carolina"
+},
+{
+"name": "Drake Powell",
+"pos": "guard",
+"ht": "6-5",
+"wt": "195",
+"born": "2005",
+"place": "Pittsboro, NC",
+"college": "North Carolina"
+},
+{
+"name": "Egor Demin",
+"pos": "guard",
+"ht": "6-8",
+"wt": "200",
+"born": "2006",
+"place": "Moscow, Russia",
+"college": "BYU"
+},
+{
+"name": "Grant Nelson",
+"pos": "forward",
+"ht": "6-11",
+"wt": "230",
+"born": "2002",
+"place": "Devils Lake, ND",
+"college": "Alabama"
+},
+{
+"name": "Josh Minott",
+"pos": "forward",
+"ht": "6-8",
+"wt": "205",
+"born": "2002",
+"place": "Boca Raton, FL",
+"college": "Memphis"
+},
+{
+"name": "Joshua Jefferson",
+"pos": "forward",
+"ht": "6-8",
+"wt": "246",
+"born": "2003",
+"place": "Las Vegas, NV",
+"college": "Iowa State"
+},
+{
+"name": "Julius Randle",
+"pos": "forward",
+"ht": "6-9",
+"wt": "250",
+"born": "1994",
+"place": "Dallas, TX",
+"college": "Kentucky"
+},
+{
+"name": "Keon Ellis",
+"pos": "guard",
+"ht": "6-4",
+"wt": "175",
+"born": "2000",
+"place": "Eustis, FL",
+"college": "Alabama"
+},
+{
+"name": "Michael Porter Jr.",
+"pos": "forward",
+"ht": "6-10",
+"wt": "218",
+"born": "1998",
+"place": "Columbia, MO",
+"college": "Missouri"
+},
+{
+"name": "Mikel Brown Jr.",
+"pos": "guard",
+"ht": "6-5",
+"wt": "180",
+"born": "2006",
+"place": "Orlando, FL",
+"college": "Louisville"
+},
+{
+"name": "Moritz Wagner",
+"pos": "center",
+"ht": "6-11",
+"wt": "245",
+"born": "1997",
+"place": "Berlin, Germany",
+"college": "Michigan"
+},
+{
+"name": "Noah Clowney",
+"pos": "forward",
+"ht": "6-10",
+"wt": "210",
+"born": "2004",
+"place": "Roebuck, SC",
+"college": "Alabama"
+},
+{
+"name": "Nolan Traore",
+"pos": "guard",
+"ht": "6-3",
+"wt": "185",
+"born": "2006",
+"place": "Creteil, France",
+"college": ""
+},
+{
+"name": "Terance Mann",
+"pos": "guard",
+"ht": "6-6",
+"wt": "215",
+"born": "1996",
+"place": "Brooklyn, NY",
+"college": "Florida State"
+},
+{
+"name": "Tyler Bilodeau",
+"pos": "forward",
+"ht": "6-8",
+"wt": "228",
+"born": "2004",
+"place": "Kennewick, WA",
+"college": "UCLA"
+}
+],
+"BOS": [
+{
+"name": "Amari Williams",
+"pos": "forward",
+"ht": "7-0",
+"wt": "262",
+"born": "2002",
+"place": "Nottingham, England",
+"college": "Kentucky"
+},
+{
+"name": "Baylor Scheierman",
+"pos": "guard",
+"ht": "6-6",
+"wt": "213",
+"born": "2000",
+"place": "Aurora, NE",
+"college": "Creighton"
+},
+{
+"name": "Chris Cenac Jr.",
+"pos": "forward",
+"ht": "6-11",
+"wt": "240",
+"born": "2007",
+"place": "New Orleans, LA",
+"college": "Houston"
+},
+{
+"name": "Derrick White",
+"pos": "guard",
+"ht": "6-4",
+"wt": "200",
+"born": "1994",
+"place": "Parker, CO",
+"college": "Colorado"
+},
+{
+"name": "Devin Carter",
+"pos": "guard",
+"ht": "6-2",
+"wt": "188",
+"born": "2002",
+"place": "Miami, FL",
+"college": "Providence"
+},
+{
+"name": "Dillon Mitchell",
+"pos": "forward",
+"ht": "6-8",
+"wt": "210",
+"born": "2003",
+"place": "Tampa, FL",
+"college": "St. John's"
+},
+{
+"name": "Hugo Gonzalez",
+"pos": "guard",
+"ht": "6-6",
+"wt": "205",
+"born": "2006",
+"place": "Madrid, Spain",
+"college": ""
+},
+{
+"name": "Jayson Tatum",
+"pos": "forward",
+"ht": "6-8",
+"wt": "224",
+"born": "1998",
+"place": "Saint Louis, MO",
+"college": "Duke"
+},
+{
+"name": "Jordan Walsh",
+"pos": "guard",
+"ht": "6-7",
+"wt": "208",
+"born": "2004",
+"place": "Desoto, TX",
+"college": "Arkansas"
+},
+{
+"name": "Luka Garza",
+"pos": "center",
+"ht": "6-10",
+"wt": "243",
+"born": "1998",
+"place": "Washington, DC",
+"college": "Iowa"
+},
+{
+"name": "Mike Conley",
+"pos": "guard",
+"ht": "6-1",
+"wt": "175",
+"born": "1987",
+"place": "Indianapolis, IN",
+"college": "Ohio State"
+},
+{
+"name": "Mitchell Robinson",
+"pos": "center",
+"ht": "7-0",
+"wt": "240",
+"born": "1998",
+"place": "Pensacola, FL",
+"college": ""
+},
+{
+"name": "Neemias Queta",
+"pos": "center",
+"ht": "7-0",
+"wt": "260",
+"born": "1999",
+"place": "Barreiro, Portugal",
+"college": "Utah State"
+},
+{
+"name": "Paul George",
+"pos": "forward",
+"ht": "6-8",
+"wt": "221",
+"born": "1990",
+"place": "Palmdale, CA",
+"college": "Fresno State"
+},
+{
+"name": "Payton Pritchard",
+"pos": "guard",
+"ht": "6-2",
+"wt": "211",
+"born": "1998",
+"place": "West Linn, OR",
+"college": "Oregon"
+},
+{
+"name": "Ron Harper Jr.",
+"pos": "guard",
+"ht": "6-5",
+"wt": "233",
+"born": "2000",
+"place": "Franklin Lakes, NJ",
+"college": "Rutgers"
+},
+{
+"name": "Sam Hauser",
+"pos": "forward",
+"ht": "6-8",
+"wt": "221",
+"born": "1997",
+"place": "Stevens Point, WI",
+"college": "Virginia"
+}
+],
+"CHA": [
+{
+"name": "Brandon Miller",
+"pos": "forward",
+"ht": "6-7",
+"wt": "200",
+"born": "2002",
+"place": "Antioch, TN",
+"college": "Alabama"
+},
+{
+"name": "Christian Anderson",
+"pos": "guard",
+"ht": "6-1",
+"wt": "180",
+"born": "2006",
+"place": "Atlanta, GA",
+"college": "Texas Tech"
+},
+{
+"name": "Coby White",
+"pos": "guard",
+"ht": "6-4",
+"wt": "195",
+"born": "2000",
+"place": "Goldsboro, NC",
+"college": "North Carolina"
+},
+{
+"name": "Dennis Schroder",
+"pos": "guard",
+"ht": "6-1",
+"wt": "175",
+"born": "1993",
+"place": "Braunschweig, Germany",
+"college": ""
+},
+{
+"name": "Grant Williams",
+"pos": "forward",
+"ht": "6-7",
+"wt": "236",
+"born": "1998",
+"place": "Charlotte, NC",
+"college": "Tennessee"
+},
+{
+"name": "Grayson Allen",
+"pos": "guard",
+"ht": "6-3",
+"wt": "198",
+"born": "1995",
+"place": "Jacksonville, FL",
+"college": "Duke"
+},
+{
+"name": "Hannes Steinbach",
+"pos": "forward",
+"ht": "6-10",
+"wt": "248",
+"born": "2006",
+"place": "Wurzburg, Germany",
+"college": "Washington"
+},
+{
+"name": "Kon Knueppel",
+"pos": "guard",
+"ht": "6-6",
+"wt": "215",
+"born": "2005",
+"place": "Milwaukee, WI",
+"college": "Duke"
+},
+{
+"name": "Kylan Boswell",
+"pos": "guard",
+"ht": "6-1",
+"wt": "226",
+"born": "2005",
+"place": "Champaign, IL",
+"college": "Illinois"
+},
+{
+"name": "Liam McNeeley",
+"pos": "guard",
+"ht": "6-7",
+"wt": "210",
+"born": "2005",
+"place": "Richardson, TX",
+"college": "UConn"
+},
+{
+"name": "Michael Ajayi",
+"pos": "forward",
+"ht": "6-7",
+"wt": "228",
+"born": "2003",
+"place": "Kent, WA",
+"college": "Butler"
+},
+{
+"name": "Moussa Diabate",
+"pos": "forward",
+"ht": "6-10",
+"wt": "210",
+"born": "2002",
+"place": "Paris, France",
+"college": "Michigan"
+},
+{
+"name": "Naz Reid",
+"pos": "center",
+"ht": "6-9",
+"wt": "264",
+"born": "1999",
+"place": "Asbury Park, NJ",
+"college": "LSU"
+},
+{
+"name": "PJ Hall",
+"pos": "center",
+"ht": "6-8",
+"wt": "245",
+"born": "2002",
+"place": "Spartanburg, SC",
+"college": "Clemson"
+},
+{
+"name": "Royce O'Neale",
+"pos": "forward",
+"ht": "6-6",
+"wt": "226",
+"born": "1993",
+"place": "Killeen, TX",
+"college": "Baylor"
+},
+{
+"name": "Ryan Kalkbrenner",
+"pos": "center",
+"ht": "7-1",
+"wt": "256",
+"born": "2002",
+"place": "Florissant, MO",
+"college": "Creighton"
+},
+{
+"name": "Sion James",
+"pos": "guard",
+"ht": "6-5",
+"wt": "220",
+"born": "2002",
+"place": "Sugar Hill, GA",
+"college": "Duke"
+},
+{
+"name": "Tidjane Salaun",
+"pos": "forward",
+"ht": "6-10",
+"wt": "207",
+"born": "2005",
+"place": "Paris, France",
+"college": ""
+}
+],
+"CHI": [
+{
+"name": "Buddy Hield",
+"pos": "guard",
+"ht": "6-4",
+"wt": "220",
+"born": "1992",
+"place": "Freeport, GB",
+"college": "Oklahoma"
+},
+{
+"name": "Caleb Wilson",
+"pos": "forward",
+"ht": "6-9",
+"wt": "211",
+"born": "2006",
+"place": "Atlanta, GA",
+"college": "North Carolina"
+},
+{
+"name": "Dailyn Swain",
+"pos": "guard",
+"ht": "6-7",
+"wt": "211",
+"born": "2005",
+"place": "Columbus, OH",
+"college": "Texas"
+},
+{
+"name": "Isaac Okoro",
+"pos": "forward",
+"ht": "6-4",
+"wt": "225",
+"born": "2001",
+"place": "Powder Springs, GA",
+"college": "Auburn"
+},
+{
+"name": "Jalen Smith",
+"pos": "forward",
+"ht": "6-8",
+"wt": "215",
+"born": "2000",
+"place": "Baltimore, MD",
+"college": "Maryland"
+},
+{
+"name": "Jaylin Sellers",
+"pos": "guard",
+"ht": "6-5",
+"wt": "205",
+"born": "2003",
+"place": "Columbus, GA",
+"college": "Providence"
+},
+{
+"name": "Jordan Hawkins",
+"pos": "guard",
+"ht": "6-5",
+"wt": "190",
+"born": "2002",
+"place": "Gaithersburg, MD",
+"college": "UConn"
+},
+{
+"name": "Josh Giddey",
+"pos": "guard",
+"ht": "6-7",
+"wt": "216",
+"born": "2002",
+"place": "",
+"college": ""
+},
+{
+"name": "Leonard Miller",
+"pos": "forward",
+"ht": "6-10",
+"wt": "220",
+"born": "2003",
+"place": "Thornhill, ON",
+"college": ""
+},
+{
+"name": "Matas Buzelis",
+"pos": "forward",
+"ht": "6-8",
+"wt": "209",
+"born": "2004",
+"place": "",
+"college": ""
+},
+{
+"name": "Nic Claxton",
+"pos": "center",
+"ht": "6-11",
+"wt": "215",
+"born": "1999",
+"place": "Greenville, SC",
+"college": "Georgia"
+},
+{
+"name": "Noa Essengue",
+"pos": "forward",
+"ht": "6-11",
+"wt": "206",
+"born": "2006",
+"place": "Orleans, France",
+"college": ""
+},
+{
+"name": "Norman Powell",
+"pos": "guard",
+"ht": "6-4",
+"wt": "215",
+"born": "1993",
+"place": "San Diego, CA",
+"college": "UCLA"
+},
+{
+"name": "Orlando Robinson",
+"pos": "center",
+"ht": "6-10",
+"wt": "235",
+"born": "2000",
+"place": "Las Vegas, NV",
+"college": "Fresno State"
+},
+{
+"name": "Patrick Williams",
+"pos": "forward",
+"ht": "6-6",
+"wt": "215",
+"born": "2001",
+"place": "Charlotte, NC",
+"college": "Florida State"
+},
+{
+"name": "Tobe Awaka",
+"pos": "forward",
+"ht": "6-8",
+"wt": "255",
+"born": "2004",
+"place": "Hyde Park, NY",
+"college": "Arizona"
+},
+{
+"name": "Tre Jones",
+"pos": "guard",
+"ht": "6-1",
+"wt": "185",
+"born": "2000",
+"place": "Apple Valley, MN",
+"college": "Duke"
+},
+{
+"name": "Zach Collins",
+"pos": "forward",
+"ht": "6-9",
+"wt": "250",
+"born": "1997",
+"place": "Las Vegas, NV",
+"college": "Gonzaga"
+}
+],
+"CLE": [
+{
+"name": "Craig Porter Jr.",
+"pos": "guard",
+"ht": "6-1",
+"wt": "180",
+"born": "2000",
+"place": "Terre Haute, IN",
+"college": "Wichita State"
+},
+{
+"name": "Donovan Mitchell",
+"pos": "guard",
+"ht": "6-2",
+"wt": "215",
+"born": "1996",
+"place": "Greenwich, CT",
+"college": "Louisville"
+},
+{
+"name": "Ernest Udeh Jr.",
+"pos": "center",
+"ht": "6-9",
+"wt": "266",
+"born": "2004",
+"place": "Orlando, FL",
+"college": "Miami"
+},
+{
+"name": "Evan Mobley",
+"pos": "center",
+"ht": "6-11",
+"wt": "215",
+"born": "2001",
+"place": "Murrieta, CA",
+"college": "USC"
+},
+{
+"name": "James Harden",
+"pos": "guard",
+"ht": "6-5",
+"wt": "220",
+"born": "1989",
+"place": "Los Angeles, CA",
+"college": "Arizona State"
+},
+{
+"name": "Jarrett Allen",
+"pos": "center",
+"ht": "6-9",
+"wt": "243",
+"born": "1998",
+"place": "Round Rock, TX",
+"college": "Texas"
+},
+{
+"name": "Jaylon Tyson",
+"pos": "guard",
+"ht": "6-6",
+"wt": "215",
+"born": "2002",
+"place": "Plano, TX",
+"college": "California"
+},
+{
+"name": "Khalifa Diop",
+"pos": "center",
+"ht": "6-11",
+"wt": "231",
+"born": "2002",
+"place": "Mbour, Senegal",
+"college": ""
+},
+{
+"name": "Mario Hezonja",
+"pos": "forward",
+"ht": "6-8",
+"wt": "220",
+"born": "1995",
+"place": "Croatia",
+"college": ""
+},
+{
+"name": "Meleek Thomas",
+"pos": "guard",
+"ht": "6-3",
+"wt": "190",
+"born": "2006",
+"place": "Pittsburgh, PA",
+"college": "Arkansas"
+},
+{
+"name": "Nae'Qwan Tomlin",
+"pos": "forward",
+"ht": "6-8",
+"wt": "210",
+"born": "2000",
+"place": "Harlem, NY",
+"college": "Memphis"
+},
+{
+"name": "Norchad Omier",
+"pos": "center",
+"ht": "6-7",
+"wt": "248",
+"born": "2001",
+"place": "Bluefields, Nicaragua",
+"college": "Baylor"
+},
+{
+"name": "Peyton Watson",
+"pos": "guard",
+"ht": "6-8",
+"wt": "200",
+"born": "2002",
+"place": "Long Beach, CA",
+"college": "UCLA"
+},
+{
+"name": "Riley Minix",
+"pos": "forward",
+"ht": "6-7",
+"wt": "230",
+"born": "2000",
+"place": "Vero Beach, FL",
+"college": "Morehead State"
+},
+{
+"name": "Sam Merrill",
+"pos": "guard",
+"ht": "6-4",
+"wt": "205",
+"born": "1996",
+"place": "Bountiful, UT",
+"college": "Utah State"
+},
+{
+"name": "Thomas Bryant",
+"pos": "center",
+"ht": "6-9",
+"wt": "248",
+"born": "1997",
+"place": "Rochester, NY",
+"college": "Indiana"
+},
+{
+"name": "Tyrese Proctor",
+"pos": "guard",
+"ht": "6-4",
+"wt": "185",
+"born": "2004",
+"place": "Sydney, NSW",
+"college": "Duke"
+},
+{
+"name": "Zack Austin",
+"pos": "guard",
+"ht": "6-5",
+"wt": "216",
+"born": "2001",
+"place": "Winston-Salem, NC",
+"college": "Pittsburgh"
+}
+],
+"DAL": [
+{
+"name": "Caleb Martin",
+"pos": "forward",
+"ht": "6-5",
+"wt": "205",
+"born": "1995",
+"place": "Mocksville, NC",
+"college": "Nevada"
+},
+{
+"name": "Cooper Flagg",
+"pos": "forward",
+"ht": "6-9",
+"wt": "205",
+"born": "2006",
+"place": "Newport, ME",
+"college": "Duke"
+},
+{
+"name": "Daniel Gafford",
+"pos": "forward",
+"ht": "6-10",
+"wt": "265",
+"born": "1998",
+"place": "El Dorado, AR",
+"college": "Arkansas"
+},
+{
+"name": "Dereck Lively II",
+"pos": "center",
+"ht": "7-1",
+"wt": "230",
+"born": "2004",
+"place": "Philadelphia, PA",
+"college": "Duke"
+},
+{
+"name": "Jett Howard",
+"pos": "guard",
+"ht": "6-8",
+"wt": "215",
+"born": "2003",
+"place": "Miami, FL",
+"college": "Michigan"
+},
+{
+"name": "Kyrie Irving",
+"pos": "guard",
+"ht": "6-2",
+"wt": "195",
+"born": "1992",
+"place": "Melbourne, VIC",
+"college": "Duke"
+},
+{
+"name": "Marcus Sasser",
+"pos": "guard",
+"ht": "6-1",
+"wt": "195",
+"born": "2000",
+"place": "Dallas, TX",
+"college": "Houston"
+},
+{
+"name": "Max Christie",
+"pos": "guard",
+"ht": "6-5",
+"wt": "190",
+"born": "2003",
+"place": "Arlington Heights, IL",
+"college": "Michigan State"
+},
+{
+"name": "Morez Johnson Jr.",
+"pos": "forward",
+"ht": "6-9",
+"wt": "250",
+"born": "2006",
+"place": "Riverdale, IL",
+"college": "Michigan"
+},
+{
+"name": "Moussa Cisse",
+"pos": "center",
+"ht": "6-11",
+"wt": "220",
+"born": "2002",
+"place": "Conakry, Guinea",
+"college": "Memphis"
+},
+{
+"name": "Naji Marshall",
+"pos": "forward",
+"ht": "6-6",
+"wt": "220",
+"born": "1998",
+"place": "Atlantic City, NJ",
+"college": "Xavier"
+},
+{
+"name": "P.J. Washington",
+"pos": "forward",
+"ht": "6-7",
+"wt": "230",
+"born": "1998",
+"place": "Louisville, KY",
+"college": "Kentucky"
+},
+{
+"name": "Santi Aldama",
+"pos": "forward",
+"ht": "7-0",
+"wt": "215",
+"born": "2001",
+"place": "Las Palmas De Gas, Spain",
+"college": "Loyola Maryland"
+},
+{
+"name": "Sergio de Larrea",
+"pos": "forward",
+"ht": "6-7",
+"wt": "202",
+"born": "2005",
+"place": "Valladolid, Spain",
+"college": ""
+},
+{
+"name": "Tarik Biberovic",
+"pos": "forward",
+"ht": "6-7",
+"wt": "218",
+"born": "2001",
+"place": "Zenica, Bosnia & Herzegovina",
+"college": ""
+},
+{
+"name": "Tobi Lawal",
+"pos": "forward",
+"ht": "6-8",
+"wt": "215",
+"born": "2003",
+"place": "London, England",
+"college": "Virginia Tech"
+},
+{
+"name": "Walter Clayton Jr.",
+"pos": "guard",
+"ht": "6-4",
+"wt": "195",
+"born": "2003",
+"place": "Lake Wales, FL",
+"college": "Florida"
+},
+{
+"name": "Zaccharie Risacher",
+"pos": "forward",
+"ht": "6-8",
+"wt": "200",
+"born": "2005",
+"place": "Malaga, Spain",
+"college": ""
+}
+],
+"DEN": [
+{
+"name": "Aaron Gordon",
+"pos": "forward",
+"ht": "6-8",
+"wt": "235",
+"born": "1995",
+"place": "San Jose, CA",
+"college": "Arizona"
+},
+{
+"name": "Alpha Diallo",
+"pos": "forward",
+"ht": "6-7",
+"wt": "210",
+"born": "1997",
+"place": "New York, NY",
+"college": "Providence"
+},
+{
+"name": "Bryce Hopkins",
+"pos": "forward",
+"ht": "6-7",
+"wt": "220",
+"born": "2002",
+"place": "Oak Park, IL",
+"college": "St. John's"
+},
+{
+"name": "Cam Whitmore",
+"pos": "forward",
+"ht": "6-6",
+"wt": "230",
+"born": "2004",
+"place": "Odenton, MD",
+"college": "Villanova"
+},
+{
+"name": "Cameron Johnson",
+"pos": "forward",
+"ht": "6-8",
+"wt": "210",
+"born": "1996",
+"place": "Moon Township, PA",
+"college": "North Carolina"
+},
+{
+"name": "Christian Braun",
+"pos": "guard",
+"ht": "6-6",
+"wt": "220",
+"born": "2001",
+"place": "Burlington, KS",
+"college": "Kansas"
+},
+{
+"name": "DaRon Holmes II",
+"pos": "forward",
+"ht": "6-9",
+"wt": "225",
+"born": "2002",
+"place": "Goodyear, AZ",
+"college": "Dayton"
+},
+{
+"name": "DeMar DeRozan",
+"pos": "guard",
+"ht": "6-6",
+"wt": "220",
+"born": "1989",
+"place": "Compton, CA",
+"college": "USC"
+},
+{
+"name": "Jamal Murray",
+"pos": "guard",
+"ht": "6-4",
+"wt": "215",
+"born": "1997",
+"place": "Kitchener, ON",
+"college": "Kentucky"
+},
+{
+"name": "Julian Strawther",
+"pos": "guard",
+"ht": "6-6",
+"wt": "205",
+"born": "2002",
+"place": "Las Vegas, NV",
+"college": "Gonzaga"
+},
+{
+"name": "Marvin Bagley III",
+"pos": "forward",
+"ht": "6-10",
+"wt": "235",
+"born": "1999",
+"place": "Phoenix, AZ",
+"college": "Duke"
+},
+{
+"name": "Nikola Jokic",
+"pos": "center",
+"ht": "6-11",
+"wt": "284",
+"born": "1995",
+"place": "Sombor, Serbia",
+"college": ""
+},
+{
+"name": "Ryan Nembhard",
+"pos": "guard",
+"ht": "5-11",
+"wt": "180",
+"born": "2003",
+"place": "Aurora, ON",
+"college": "Gonzaga"
+},
+{
+"name": "Spencer Jones",
+"pos": "forward",
+"ht": "6-7",
+"wt": "225",
+"born": "2001",
+"place": "Roeland Park, KS",
+"college": "Stanford"
+},
+{
+"name": "Trevon Brazile",
+"pos": "forward",
+"ht": "6-10",
+"wt": "220",
+"born": "2003",
+"place": "Springfield, MO",
+"college": "Arkansas"
+},
+{
+"name": "Tyus Jones",
+"pos": "guard",
+"ht": "6-0",
+"wt": "196",
+"born": "1996",
+"place": "Burnsville, MN",
+"college": "Duke"
+},
+{
+"name": "Zeke Nnaji",
+"pos": "forward",
+"ht": "6-10",
+"wt": "240",
+"born": "2001",
+"place": "Lakeville, MN",
+"college": "Arizona"
+}
+],
+"DET": [
+{
+"name": "Ausar Thompson",
+"pos": "guard",
+"ht": "6-7",
+"wt": "205",
+"born": "2003",
+"place": "Oakland, CA",
+"college": ""
+},
+{
+"name": "Cade Cunningham",
+"pos": "guard",
+"ht": "6-6",
+"wt": "220",
+"born": "2001",
+"place": "Arlington, TX",
+"college": "Oklahoma State"
+},
+{
+"name": "Chaz Lanier",
+"pos": "guard",
+"ht": "6-3",
+"wt": "206",
+"born": "2001",
+"place": "Nashville, TN",
+"college": "Tennessee"
+},
+{
+"name": "Daniss Jenkins",
+"pos": "guard",
+"ht": "6-4",
+"wt": "165",
+"born": "2001",
+"place": "Dallas, TX",
+"college": "St. John's"
+},
+{
+"name": "Duncan Robinson",
+"pos": "forward",
+"ht": "6-7",
+"wt": "215",
+"born": "1994",
+"place": "York, ME",
+"college": "Michigan"
+},
+{
+"name": "Ebuka Okorie",
+"pos": "guard",
+"ht": "6-2",
+"wt": "186",
+"born": "2007",
+"place": "Nashua, NH",
+"college": "Stanford"
+},
+{
+"name": "Elijah Harkless",
+"pos": "guard",
+"ht": "6-3",
+"wt": "195",
+"born": "2000",
+"place": "San Bernardino, CA",
+"college": "UNLV"
+},
+{
+"name": "Isaac Jones",
+"pos": "center",
+"ht": "6-8",
+"wt": "245",
+"born": "2000",
+"place": "Spanaway, WA",
+"college": "Washington State"
+},
+{
+"name": "Isaiah Joe",
+"pos": "guard",
+"ht": "6-4",
+"wt": "165",
+"born": "1999",
+"place": "Fort Smith, AR",
+"college": "Arkansas"
+},
+{
+"name": "Jalen Duren",
+"pos": "center",
+"ht": "6-10",
+"wt": "250",
+"born": "2003",
+"place": "Sharon Hill, PA",
+"college": "Memphis"
+},
+{
+"name": "Javonte Green",
+"pos": "guard",
+"ht": "6-5",
+"wt": "205",
+"born": "1993",
+"place": "Petersburg, VA",
+"college": "Radford"
+},
+{
+"name": "John Collins",
+"pos": "forward",
+"ht": "6-9",
+"wt": "226",
+"born": "1997",
+"place": "West Palm Beach, FL",
+"college": "Wake Forest"
+},
+{
+"name": "Kevin Huerter",
+"pos": "guard",
+"ht": "6-6",
+"wt": "198",
+"born": "1998",
+"place": "Albany, NY",
+"college": "Maryland"
+},
+{
+"name": "Paul Reed",
+"pos": "forward",
+"ht": "6-9",
+"wt": "210",
+"born": "1999",
+"place": "Orlando, FL",
+"college": "DePaul"
+},
+{
+"name": "Ronald Holland II",
+"pos": "forward",
+"ht": "6-8",
+"wt": "206",
+"born": "2005",
+"place": "Duncanville, TX",
+"college": ""
+},
+{
+"name": "Taurean Prince",
+"pos": "forward",
+"ht": "6-6",
+"wt": "218",
+"born": "1994",
+"place": "San Marcos, TX",
+"college": "Baylor"
+},
+{
+"name": "Tolu Smith",
+"pos": "forward",
+"ht": "6-11",
+"wt": "250",
+"born": "2000",
+"place": "Bay Saint Louis, MS",
+"college": "Mississippi State"
+},
+{
+"name": "Ugonna Onyenso",
+"pos": "center",
+"ht": "7-0",
+"wt": "236",
+"born": "2004",
+"place": "Owerri, Nigeria",
+"college": "Virginia"
+}
+],
+"GSW": [
+{
+"name": "Al Horford",
+"pos": "center",
+"ht": "6-8",
+"wt": "240",
+"born": "1986",
+"place": "Puerto Plata, Dominican Republic",
+"college": "Florida"
+},
+{
+"name": "Brandin Podziemski",
+"pos": "guard",
+"ht": "6-4",
+"wt": "205",
+"born": "2003",
+"place": "Greenfield, WI",
+"college": "Santa Clara"
+},
+{
+"name": "Brandon Williams",
+"pos": "guard",
+"ht": "6-1",
+"wt": "190",
+"born": "1999",
+"place": "Los Angeles, CA",
+"college": "Arizona"
+},
+{
+"name": "Charles Bassey",
+"pos": "center",
+"ht": "6-10",
+"wt": "230",
+"born": "2000",
+"place": "Lagos, Nigeria",
+"college": "Western Kentucky"
+},
+{
+"name": "De'Anthony Melton",
+"pos": "guard",
+"ht": "6-2",
+"wt": "200",
+"born": "1998",
+"place": "North Hollywood, CA",
+"college": "USC"
+},
+{
+"name": "Draymond Green",
+"pos": "forward",
+"ht": "6-6",
+"wt": "230",
+"born": "1990",
+"place": "Saginaw, MI",
+"college": "Michigan State"
+},
+{
+"name": "Gary Payton II",
+"pos": "guard",
+"ht": "6-2",
+"wt": "195",
+"born": "1992",
+"place": "Las Vegas, NV",
+"college": "Oregon State"
+},
+{
+"name": "Georges Niang",
+"pos": "forward",
+"ht": "6-6",
+"wt": "230",
+"born": "1993",
+"place": "Methuen, MA",
+"college": "Iowa State"
+},
+{
+"name": "Graham Ike",
+"pos": "forward",
+"ht": "6-9",
+"wt": "250",
+"born": "2002",
+"place": "Aurora, CO",
+"college": "Gonzaga"
+},
+{
+"name": "Gui Santos",
+"pos": "forward",
+"ht": "6-7",
+"wt": "185",
+"born": "2002",
+"place": "Brasilia, Brazil",
+"college": ""
+},
+{
+"name": "Jimmy Butler III",
+"pos": "forward",
+"ht": "6-6",
+"wt": "230",
+"born": "1989",
+"place": "Houston, TX",
+"college": "Marquette"
+},
+{
+"name": "Kristaps Porzingis",
+"pos": "center",
+"ht": "7-2",
+"wt": "240",
+"born": "1995",
+"place": "Liepaja, Latvia",
+"college": ""
+},
+{
+"name": "LJ Cryer",
+"pos": "guard",
+"ht": "6-0",
+"wt": "200",
+"born": "2001",
+"place": "Katy, TX",
+"college": "Houston"
+},
+{
+"name": "Malevy Leons",
+"pos": "forward",
+"ht": "6-9",
+"wt": "203",
+"born": "1999",
+"place": "IJmuiden, Netherlands",
+"college": "Bradley"
+},
+{
+"name": "Moses Moody",
+"pos": "guard",
+"ht": "6-5",
+"wt": "211",
+"born": "2002",
+"place": "Little Rock, AR",
+"college": "Arkansas"
+},
+{
+"name": "Stephen Curry",
+"pos": "guard",
+"ht": "6-2",
+"wt": "185",
+"born": "1988",
+"place": "Akron, OH",
+"college": "Davidson"
+},
+{
+"name": "Will Richard",
+"pos": "guard",
+"ht": "6-3",
+"wt": "206",
+"born": "2002",
+"place": "Fairburn, GA",
+"college": "Florida"
+},
+{
+"name": "Yaxel Lendeborg",
+"pos": "forward",
+"ht": "6-9",
+"wt": "241",
+"born": "2002",
+"place": "Pennsauken, NJ",
+"college": "Michigan"
+}
+],
+"HOU": [
+{
+"name": "Alperen Sengun",
+"pos": "center",
+"ht": "6-11",
+"wt": "243",
+"born": "2002",
+"place": "Giresun, Türkiye",
+"college": ""
+},
+{
+"name": "Amen Thompson",
+"pos": "guard",
+"ht": "6-7",
+"wt": "200",
+"born": "2003",
+"place": "Oakland, CA",
+"college": ""
+},
+{
+"name": "Bogdan Bogdanovic",
+"pos": "guard",
+"ht": "6-5",
+"wt": "225",
+"born": "1992",
+"place": "Belgrade, Serbia",
+"college": ""
+},
+{
+"name": "Bruce Thornton",
+"pos": "guard",
+"ht": "6-0",
+"wt": "229",
+"born": "2003",
+"place": "Fairburn, GA",
+"college": "Ohio State"
+},
+{
+"name": "Clint Capela",
+"pos": "center",
+"ht": "6-10",
+"wt": "256",
+"born": "1994",
+"place": "Geneva, Switzerland",
+"college": ""
+},
+{
+"name": "Fred VanVleet",
+"pos": "guard",
+"ht": "6-0",
+"wt": "197",
+"born": "1994",
+"place": "Rockford, IL",
+"college": "Wichita State"
+},
+{
+"name": "Isaiah Crawford",
+"pos": "forward",
+"ht": "6-6",
+"wt": "220",
+"born": "2001",
+"place": "Fort Worth, TX",
+"college": "Louisiana Tech"
+},
+{
+"name": "Jabari Smith Jr.",
+"pos": "forward",
+"ht": "6-11",
+"wt": "220",
+"born": "2003",
+"place": "Fayetteville, GA",
+"college": "Auburn"
+},
+{
+"name": "Jae'Sean Tate",
+"pos": "forward",
+"ht": "6-4",
+"wt": "230",
+"born": "1995",
+"place": "Pickerington, OH",
+"college": "Ohio State"
+},
+{
+"name": "Julian Phillips",
+"pos": "forward",
+"ht": "6-6",
+"wt": "198",
+"born": "2003",
+"place": "Blythewood, SC",
+"college": "Tennessee"
+},
+{
+"name": "Kevin Durant",
+"pos": "forward",
+"ht": "6-11",
+"wt": "240",
+"born": "1988",
+"place": "Suitland, MD",
+"college": "Texas"
+},
+{
+"name": "Marcus Smart",
+"pos": "guard",
+"ht": "6-3",
+"wt": "220",
+"born": "1994",
+"place": "Flower Mound, TX",
+"college": "Oklahoma State"
+},
+{
+"name": "Oscar Tshiebwe",
+"pos": "center",
+"ht": "6-8",
+"wt": "255",
+"born": "1999",
+"place": "Lubumbashi, Congo",
+"college": "Kentucky"
+},
+{
+"name": "Quadir Copeland",
+"pos": "guard",
+"ht": "6-6",
+"wt": "220",
+"born": "2003",
+"place": "Philadelphia, PA",
+"college": "NC State"
+},
+{
+"name": "Reed Sheppard",
+"pos": "guard",
+"ht": "6-2",
+"wt": "185",
+"born": "2004",
+"place": "London, KY",
+"college": "Kentucky"
+},
+{
+"name": "Steven Adams",
+"pos": "center",
+"ht": "6-11",
+"wt": "265",
+"born": "1993",
+"place": "Rotorua, New Zealand",
+"college": "Pittsburgh"
+},
+{
+"name": "Tari Eason",
+"pos": "forward",
+"ht": "6-8",
+"wt": "215",
+"born": "2001",
+"place": "Los Angeles, CA",
+"college": "LSU"
+}
+],
+"IND": [
+{
+"name": "Aaron Nesmith",
+"pos": "guard",
+"ht": "6-5",
+"wt": "215",
+"born": "1999",
+"place": "Charleston, SC",
+"college": "Vanderbilt"
+},
+{
+"name": "Andrew Nembhard",
+"pos": "guard",
+"ht": "6-4",
+"wt": "191",
+"born": "2000",
+"place": "Aurora, ON",
+"college": "Gonzaga"
+},
+{
+"name": "Ben Sheppard",
+"pos": "guard",
+"ht": "6-6",
+"wt": "190",
+"born": "2001",
+"place": "Atlanta, GA",
+"college": "Belmont"
+},
+{
+"name": "Braden Smith",
+"pos": "guard",
+"ht": "5-10",
+"wt": "167",
+"born": "2003",
+"place": "Westfield, IN",
+"college": "Purdue"
+},
+{
+"name": "Ivica Zubac",
+"pos": "center",
+"ht": "7-0",
+"wt": "240",
+"born": "1997",
+"place": "Mostar, Bosnia & Herzegovina",
+"college": ""
+},
+{
+"name": "Jalen Slawson",
+"pos": "forward",
+"ht": "6-7",
+"wt": "215",
+"born": "1999",
+"place": "Summerville, SC",
+"college": "Furman"
+},
+{
+"name": "Jarace Walker",
+"pos": "forward",
+"ht": "6-7",
+"wt": "235",
+"born": "2003",
+"place": "New Freedom, PA",
+"college": "Houston"
+},
+{
+"name": "Jay Huff",
+"pos": "center",
+"ht": "7-1",
+"wt": "240",
+"born": "1997",
+"place": "Durham, NC",
+"college": "Virginia"
+},
+{
+"name": "Johnny Furphy",
+"pos": "guard",
+"ht": "6-8",
+"wt": "200",
+"born": "2004",
+"place": "Melbourne, VIC",
+"college": "Kansas"
+},
+{
+"name": "Kelly Oubre Jr.",
+"pos": "guard",
+"ht": "6-8",
+"wt": "203",
+"born": "1995",
+"place": "Henderson, NV",
+"college": "Kansas"
+},
+{
+"name": "Kobe Brown",
+"pos": "guard",
+"ht": "6-7",
+"wt": "250",
+"born": "2000",
+"place": "Huntsville, AL",
+"college": "Missouri"
+},
+{
+"name": "Larry Nance Jr.",
+"pos": "forward",
+"ht": "6-6",
+"wt": "245",
+"born": "1993",
+"place": "Akron, OH",
+"college": "Wyoming"
+},
+{
+"name": "Obi Toppin",
+"pos": "forward",
+"ht": "6-9",
+"wt": "220",
+"born": "1998",
+"place": "Brooklyn, NY",
+"college": "Dayton"
+},
+{
+"name": "Pascal Siakam",
+"pos": "forward",
+"ht": "6-8",
+"wt": "245",
+"born": "1994",
+"place": "Douala, Cameroon",
+"college": "New Mexico State"
+},
+{
+"name": "Quenton Jackson",
+"pos": "guard",
+"ht": "6-4",
+"wt": "173",
+"born": "1998",
+"place": "Los Angeles, CA",
+"college": "Texas A&M"
+},
+{
+"name": "T.J. McConnell",
+"pos": "guard",
+"ht": "6-1",
+"wt": "190",
+"born": "1992",
+"place": "Pittsburgh, PA",
+"college": "Arizona"
+},
+{
+"name": "Tyrese Haliburton",
+"pos": "guard",
+"ht": "6-5",
+"wt": "185",
+"born": "2000",
+"place": "Oshkosh, WI",
+"college": "Iowa State"
+}
+],
+"LAC": [
+{
+"name": "Baba Miller",
+"pos": "forward",
+"ht": "6-11",
+"wt": "208",
+"born": "2004",
+"place": "Mallorca, Spain",
+"college": "Cincinnati"
+},
+{
+"name": "Blake Wesley",
+"pos": "guard",
+"ht": "6-4",
+"wt": "190",
+"born": "2003",
+"place": "South Bend, IN",
+"college": "Notre Dame"
+},
+{
+"name": "Bradley Beal",
+"pos": "guard",
+"ht": "6-4",
+"wt": "207",
+"born": "1993",
+"place": "Saint Louis, MO",
+"college": "Florida"
+},
+{
+"name": "Brandon Ingram",
+"pos": "forward",
+"ht": "6-8",
+"wt": "190",
+"born": "1997",
+"place": "Kinston, NC",
+"college": "Duke"
+},
+{
+"name": "Brook Lopez",
+"pos": "center",
+"ht": "7-1",
+"wt": "282",
+"born": "1988",
+"place": "North Hollywood, CA",
+"college": "Stanford"
+},
+{
+"name": "Cam Christie",
+"pos": "guard",
+"ht": "6-5",
+"wt": "190",
+"born": "2005",
+"place": "Arlington Heights, IL",
+"college": "Minnesota"
+},
+{
+"name": "Darius Garland",
+"pos": "guard",
+"ht": "6-1",
+"wt": "192",
+"born": "2000",
+"place": "Gary, IN",
+"college": "Vanderbilt"
+},
+{
+"name": "Derrick Jones Jr.",
+"pos": "forward",
+"ht": "6-6",
+"wt": "210",
+"born": "1997",
+"place": "Chester, PA",
+"college": "UNLV"
+},
+{
+"name": "Gradey Dick",
+"pos": "guard",
+"ht": "6-7",
+"wt": "200",
+"born": "2003",
+"place": "Wichita, KS",
+"college": "Kansas"
+},
+{
+"name": "Isaiah Jackson",
+"pos": "forward",
+"ht": "6-8",
+"wt": "205",
+"born": "2002",
+"place": "Pontiac, MI",
+"college": "Kentucky"
+},
+{
+"name": "Jalen Pickett",
+"pos": "guard",
+"ht": "6-2",
+"wt": "202",
+"born": "1999",
+"place": "Rochester, NY",
+"college": "Penn State"
+},
+{
+"name": "Jordan Miller",
+"pos": "guard",
+"ht": "6-5",
+"wt": "194",
+"born": "2000",
+"place": "Middleburg, VA",
+"college": "Miami"
+},
+{
+"name": "Keaton Wagler",
+"pos": "guard",
+"ht": "6-5",
+"wt": "188",
+"born": "2007",
+"place": "Shawnee, KS",
+"college": "Illinois"
+},
+{
+"name": "Kobe Sanders",
+"pos": "guard",
+"ht": "6-8",
+"wt": "207",
+"born": "2002",
+"place": "San Diego, CA",
+"college": "Nevada"
+},
+{
+"name": "Kris Dunn",
+"pos": "guard",
+"ht": "6-3",
+"wt": "205",
+"born": "1994",
+"place": "New London, CT",
+"college": "Providence"
+},
+{
+"name": "Max Strus",
+"pos": "guard",
+"ht": "6-5",
+"wt": "215",
+"born": "1996",
+"place": "Hickory Hills, IL",
+"college": "DePaul"
+},
+{
+"name": "Nick Martinelli",
+"pos": "forward",
+"ht": "6-7",
+"wt": "224",
+"born": "2004",
+"place": "Glenview, IL",
+"college": "Northwestern"
+},
+{
+"name": "Rui Hachimura",
+"pos": "forward",
+"ht": "6-8",
+"wt": "230",
+"born": "1998",
+"place": "Toyama, Japan",
+"college": "Gonzaga"
+},
+{
+"name": "Yanic Konan Niederhauser",
+"pos": "center",
+"ht": "6-11",
+"wt": "242",
+"born": "2003",
+"place": "Fraschels, Switzerland",
+"college": "Penn State"
+}
+],
+"LAL": [
+{
+"name": "AK Okereke",
+"pos": "forward",
+"ht": "6-7",
+"wt": "244",
+"born": "2003",
+"place": "Clovis, CA",
+"college": "Vanderbilt"
+},
+{
+"name": "Adou Thiero",
+"pos": "forward",
+"ht": "6-8",
+"wt": "220",
+"born": "2004",
+"place": "Pittsburgh, PA",
+"college": "Arkansas"
+},
+{
+"name": "Arthur Kaluma",
+"pos": "forward",
+"ht": "6-6",
+"wt": "223",
+"born": "2002",
+"place": "Glendale, AZ",
+"college": "Texas"
+},
+{
+"name": "Austin Reaves",
+"pos": "guard",
+"ht": "6-5",
+"wt": "197",
+"born": "1998",
+"place": "Newark, AR",
+"college": "Oklahoma"
+},
+{
+"name": "Bronny James",
+"pos": "guard",
+"ht": "6-2",
+"wt": "210",
+"born": "2004",
+"place": "Akron, OH",
+"college": "USC"
+},
+{
+"name": "Cameron Carr",
+"pos": "guard",
+"ht": "6-5",
+"wt": "184",
+"born": "2004",
+"place": "Eden Prairie, MN",
+"college": "Baylor"
+},
+{
+"name": "Carson Cooper",
+"pos": "center",
+"ht": "6-11",
+"wt": "245",
+"born": "2004",
+"place": "Jackson, MI",
+"college": "Michigan State"
+},
+{
+"name": "Chris Manon",
+"pos": "guard",
+"ht": "6-4",
+"wt": "209",
+"born": "2001",
+"place": "New Milford, NJ",
+"college": "Vanderbilt"
+},
+{
+"name": "Collin Sexton",
+"pos": "guard",
+"ht": "6-3",
+"wt": "190",
+"born": "1999",
+"place": "Marietta, GA",
+"college": "Alabama"
+},
+{
+"name": "Jaden Hardy",
+"pos": "guard",
+"ht": "6-3",
+"wt": "198",
+"born": "2002",
+"place": "Henderson, NV",
+"college": ""
+},
+{
+"name": "Jake LaRavia",
+"pos": "forward",
+"ht": "6-7",
+"wt": "235",
+"born": "2001",
+"place": "Indianapolis, IN",
+"college": "Wake Forest"
+},
+{
+"name": "Jarred Vanderbilt",
+"pos": "forward",
+"ht": "6-8",
+"wt": "214",
+"born": "1999",
+"place": "Houston, TX",
+"college": "Kentucky"
+},
+{
+"name": "Kevon Looney",
+"pos": "forward",
+"ht": "6-9",
+"wt": "222",
+"born": "1996",
+"place": "Milwaukee, WI",
+"college": "UCLA"
+},
+{
+"name": "Luka Doncic",
+"pos": "guard",
+"ht": "6-8",
+"wt": "230",
+"born": "1999",
+"place": "Ljubljana, Slovenia",
+"college": ""
+},
+{
+"name": "Matisse Thybulle",
+"pos": "guard",
+"ht": "6-5",
+"wt": "202",
+"born": "1997",
+"place": "Issaquah, WA",
+"college": "Washington"
+},
+{
+"name": "Quentin Grimes",
+"pos": "guard",
+"ht": "6-4",
+"wt": "210",
+"born": "2000",
+"place": "The Woodlands, TX",
+"college": "Houston"
+},
+{
+"name": "Sandro Mamukelashvili",
+"pos": "forward",
+"ht": "6-9",
+"wt": "240",
+"born": "1999",
+"place": "Tbilisi, Georgia",
+"college": "Seton Hall"
+},
+{
+"name": "Walker Kessler",
+"pos": "center",
+"ht": "7-2",
+"wt": "245",
+"born": "2001",
+"place": "Newnan, GA",
+"college": "Auburn"
+},
+{
+"name": "Ziaire Williams",
+"pos": "forward",
+"ht": "6-9",
+"wt": "185",
+"born": "2001",
+"place": "Lancaster, CA",
+"college": "Stanford"
+}
+],
+"MEM": [
+{
+"name": "Cam Spencer",
+"pos": "guard",
+"ht": "6-3",
+"wt": "205",
+"born": "2000",
+"place": "Davidsonville, MD",
+"college": "UConn"
+},
+{
+"name": "Cameron Boozer",
+"pos": "forward",
+"ht": "6-8",
+"wt": "253",
+"born": "2007",
+"place": "Miami, FL",
+"college": "Duke"
+},
+{
+"name": "Cedric Coward",
+"pos": "forward",
+"ht": "6-5",
+"wt": "206",
+"born": "2003",
+"place": "Fresno, CA",
+"college": "Washington State"
+},
+{
+"name": "GG Jackson",
+"pos": "forward",
+"ht": "6-9",
+"wt": "210",
+"born": "2004",
+"place": "Columbia, SC",
+"college": "South Carolina"
+},
+{
+"name": "Isaiah Stewart",
+"pos": "center",
+"ht": "6-8",
+"wt": "250",
+"born": "2001",
+"place": "Rochester, NY",
+"college": "Washington"
+},
+{
+"name": "Jahmai Mashack",
+"pos": "guard",
+"ht": "6-3",
+"wt": "197",
+"born": "2002",
+"place": "Fontana, CA",
+"college": "Tennessee"
+},
+{
+"name": "Javon Small",
+"pos": "guard",
+"ht": "6-1",
+"wt": "190",
+"born": "2002",
+"place": "South Bend, IN",
+"college": "West Virginia"
+},
+{
+"name": "Jaylen Wells",
+"pos": "forward",
+"ht": "6-7",
+"wt": "206",
+"born": "2003",
+"place": "Sacramento, CA",
+"college": "Washington State"
+},
+{
+"name": "Jerami Grant",
+"pos": "forward",
+"ht": "6-7",
+"wt": "213",
+"born": "1994",
+"place": "Portland, OR",
+"college": "Syracuse"
+},
+{
+"name": "Karim Lopez",
+"pos": "forward",
+"ht": "6-8",
+"wt": "222",
+"born": "2007",
+"place": "Sonora, Mexico",
+"college": ""
+},
+{
+"name": "Kris Murray",
+"pos": "forward",
+"ht": "6-8",
+"wt": "218",
+"born": "2000",
+"place": "Cedar Rapids, IA",
+"college": "Iowa"
+},
+{
+"name": "Lawson Lovering",
+"pos": "center",
+"ht": "7-1",
+"wt": "233",
+"born": "2003",
+"place": "Cheyenne, WY",
+"college": "Utah"
+},
+{
+"name": "Olivier-Maxence Prosper",
+"pos": "forward",
+"ht": "6-7",
+"wt": "230",
+"born": "2002",
+"place": "Montreal, PQ",
+"college": "Marquette"
+},
+{
+"name": "Quinten Post",
+"pos": "center",
+"ht": "7-0",
+"wt": "238",
+"born": "2000",
+"place": "Amsterdam, Netherlands",
+"college": "Boston College"
+},
+{
+"name": "Richie Saunders",
+"pos": "guard",
+"ht": "6-5",
+"wt": "205",
+"born": "2001",
+"place": "Riverton, UT",
+"college": "BYU"
+},
+{
+"name": "Scotty Pippen Jr.",
+"pos": "guard",
+"ht": "6-2",
+"wt": "170",
+"born": "2000",
+"place": "Los Angeles, CA",
+"college": "Vanderbilt"
+},
+{
+"name": "Taylor Hendricks",
+"pos": "forward",
+"ht": "6-9",
+"wt": "215",
+"born": "2003",
+"place": "Fort Lauderdale, FL",
+"college": "UCF"
+},
+{
+"name": "Ty Jerome",
+"pos": "guard",
+"ht": "6-5",
+"wt": "195",
+"born": "1997",
+"place": "New Rochelle, NY",
+"college": "Virginia"
+},
+{
+"name": "Zach Edey",
+"pos": "center",
+"ht": "7-3",
+"wt": "305",
+"born": "2002",
+"place": "Toronto, ON",
+"college": "Purdue"
+}
+],
+"MIA": [
+{
+"name": "Andrew Wiggins",
+"pos": "forward",
+"ht": "6-7",
+"wt": "210",
+"born": "1995",
+"place": "Thornhill, ON",
+"college": "Kansas"
+},
+{
+"name": "Bam Adebayo",
+"pos": "center",
+"ht": "6-9",
+"wt": "260",
+"born": "1997",
+"place": "Newark, NJ",
+"college": "Kentucky"
+},
+{
+"name": "Bobby Portis",
+"pos": "forward",
+"ht": "6-9",
+"wt": "250",
+"born": "1995",
+"place": "Little Rock, AR",
+"college": "Arkansas"
+},
+{
+"name": "Davion Mitchell",
+"pos": "guard",
+"ht": "6-0",
+"wt": "210",
+"born": "1998",
+"place": "Hinesville, GA",
+"college": "Baylor"
+},
+{
+"name": "Dru Smith",
+"pos": "guard",
+"ht": "6-2",
+"wt": "200",
+"born": "1997",
+"place": "Evansville, IN",
+"college": "Missouri"
+},
+{
+"name": "Giannis Antetokounmpo",
+"pos": "forward",
+"ht": "6-11",
+"wt": "243",
+"born": "1994",
+"place": "Athens, Greece",
+"college": ""
+},
+{
+"name": "Keshad Johnson",
+"pos": "forward",
+"ht": "6-6",
+"wt": "230",
+"born": "2001",
+"place": "Oakland, CA",
+"college": "Arizona"
+},
+{
+"name": "Klay Thompson",
+"pos": "guard",
+"ht": "6-5",
+"wt": "220",
+"born": "1990",
+"place": "Los Angeles, CA",
+"college": "Washington State"
+},
+{
+"name": "Myron Gardner",
+"pos": "forward",
+"ht": "6-5",
+"wt": "225",
+"born": "2001",
+"place": "Detroit, MI",
+"college": "Little Rock"
+},
+{
+"name": "Nick Richards",
+"pos": "center",
+"ht": "6-11",
+"wt": "245",
+"born": "1997",
+"place": "Kingston, Jamaica",
+"college": "Kentucky"
+},
+{
+"name": "Nikola Jovic",
+"pos": "forward",
+"ht": "6-10",
+"wt": "240",
+"born": "2003",
+"place": "",
+"college": ""
+},
+{
+"name": "Pelle Larsson",
+"pos": "guard",
+"ht": "6-5",
+"wt": "215",
+"born": "2001",
+"place": "Nacka, Sweden",
+"college": "Arizona"
+},
+{
+"name": "Ryan Conwell",
+"pos": "guard",
+"ht": "6-3",
+"wt": "220",
+"born": "2004",
+"place": "Indianapolis, IN",
+"college": "Louisville"
+},
+{
+"name": "Simone Fontecchio",
+"pos": "forward",
+"ht": "6-7",
+"wt": "220",
+"born": "1995",
+"place": "L'aquila, Italy",
+"college": ""
+},
+{
+"name": "Tim Hardaway Jr.",
+"pos": "guard",
+"ht": "6-5",
+"wt": "205",
+"born": "1992",
+"place": "Alameda, CA",
+"college": "Michigan"
+},
+{
+"name": "Tre Donaldson",
+"pos": "guard",
+"ht": "6-2",
+"wt": "210",
+"born": "2003",
+"place": "Tallahassee, FL",
+"college": "Miami"
+},
+{
+"name": "Vladislav Goldin",
+"pos": "center",
+"ht": "7-0",
+"wt": "255",
+"born": "2001",
+"place": "Nalchick, Russia",
+"college": "Michigan"
+}
+],
+"MIL": [
+{
+"name": "AJ Green",
+"pos": "guard",
+"ht": "6-4",
+"wt": "190",
+"born": "1999",
+"place": "Cedar Falls, IA",
+"college": "Northern Iowa"
+},
+{
+"name": "Bogoljub Markovic",
+"pos": "forward",
+"ht": "6-11",
+"wt": "210",
+"born": "2005",
+"place": "",
+"college": ""
+},
+{
+"name": "Brayden Burries",
+"pos": "guard",
+"ht": "6-4",
+"wt": "215",
+"born": "2005",
+"place": "San Bernardino, CA",
+"college": "Arizona"
+},
+{
+"name": "Caris LeVert",
+"pos": "guard",
+"ht": "6-7",
+"wt": "205",
+"born": "1994",
+"place": "Pickerington, OH",
+"college": "Michigan"
+},
+{
+"name": "Cormac Ryan",
+"pos": "guard",
+"ht": "6-5",
+"wt": "195",
+"born": "1998",
+"place": "New York, NY",
+"college": "North Carolina"
+},
+{
+"name": "Gary Trent Jr.",
+"pos": "guard",
+"ht": "6-5",
+"wt": "204",
+"born": "1999",
+"place": "Columbus, OH",
+"college": "Duke"
+},
+{
+"name": "Jaime Jaquez Jr.",
+"pos": "forward",
+"ht": "6-6",
+"wt": "230",
+"born": "2001",
+"place": "Camarillo, CA",
+"college": "UCLA"
+},
+{
+"name": "Jericho Sims",
+"pos": "center",
+"ht": "6-10",
+"wt": "250",
+"born": "1998",
+"place": "Minneapolis, MN",
+"college": "Texas"
+},
+{
+"name": "Kam Jones",
+"pos": "guard",
+"ht": "6-4",
+"wt": "200",
+"born": "2002",
+"place": "Memphis, TN",
+"college": "Marquette"
+},
+{
+"name": "Kasparas Jakucionis",
+"pos": "guard",
+"ht": "6-5",
+"wt": "205",
+"born": "2006",
+"place": "Vilnius, Lithuania",
+"college": "Illinois"
+},
+{
+"name": "Kel'el Ware",
+"pos": "center",
+"ht": "7-0",
+"wt": "250",
+"born": "2004",
+"place": "North Little Rock, AR",
+"college": "Indiana"
+},
+{
+"name": "Kyle Kuzma",
+"pos": "forward",
+"ht": "6-8",
+"wt": "221",
+"born": "1995",
+"place": "Flint, MI",
+"college": "Utah"
+},
+{
+"name": "Myles Turner",
+"pos": "center",
+"ht": "6-11",
+"wt": "250",
+"born": "1996",
+"place": "Bedford, TX",
+"college": "Texas"
+},
+{
+"name": "Nate Ament",
+"pos": "forward",
+"ht": "6-10",
+"wt": "211",
+"born": "2006",
+"place": "Manassas, VA",
+"college": "Tennessee"
+},
+{
+"name": "Ousmane Dieng",
+"pos": "forward",
+"ht": "6-9",
+"wt": "185",
+"born": "2003",
+"place": "Lot-et-Garonne, France",
+"college": ""
+},
+{
+"name": "Pete Nance",
+"pos": "forward",
+"ht": "6-9",
+"wt": "225",
+"born": "2000",
+"place": "Akron, OH",
+"college": "North Carolina"
+},
+{
+"name": "Ryan Rollins",
+"pos": "guard",
+"ht": "6-3",
+"wt": "180",
+"born": "2002",
+"place": "Macomb, MI",
+"college": "Toledo"
+},
+{
+"name": "Tyler Herro",
+"pos": "guard",
+"ht": "6-5",
+"wt": "205",
+"born": "2000",
+"place": "Milwaukee, WI",
+"college": "Kentucky"
+}
+],
+"MIN": [
+{
+"name": "Anthony Edwards",
+"pos": "guard",
+"ht": "6-4",
+"wt": "225",
+"born": "2001",
+"place": "Atlanta, GA",
+"college": "Georgia"
+},
+{
+"name": "Ayo Dosunmu",
+"pos": "guard",
+"ht": "6-4",
+"wt": "200",
+"born": "2000",
+"place": "Chicago, IL",
+"college": "Illinois"
+},
+{
+"name": "Bones Hyland",
+"pos": "guard",
+"ht": "6-2",
+"wt": "169",
+"born": "2000",
+"place": "Wilmington, DE",
+"college": "VCU"
+},
+{
+"name": "Cody Williams",
+"pos": "forward",
+"ht": "6-8",
+"wt": "190",
+"born": "2004",
+"place": "Gilbert, AZ",
+"college": "Colorado"
+},
+{
+"name": "Donte DiVincenzo",
+"pos": "guard",
+"ht": "6-4",
+"wt": "203",
+"born": "1997",
+"place": "Newark, DE",
+"college": "Villanova"
+},
+{
+"name": "Isaiah Evans",
+"pos": "forward",
+"ht": "6-6",
+"wt": "186",
+"born": "2005",
+"place": "Fayetteville, NC",
+"college": "Duke"
+},
+{
+"name": "Jaden McDaniels",
+"pos": "forward",
+"ht": "6-9",
+"wt": "185",
+"born": "2000",
+"place": "Seattle, WA",
+"college": "Washington"
+},
+{
+"name": "Jaylen Clark",
+"pos": "guard",
+"ht": "6-5",
+"wt": "205",
+"born": "2001",
+"place": "Riverside, CA",
+"college": "UCLA"
+},
+{
+"name": "Joan Beringer",
+"pos": "forward",
+"ht": "6-11",
+"wt": "230",
+"born": "2006",
+"place": "Sélestat, France",
+"college": ""
+},
+{
+"name": "Johni Broome",
+"pos": "forward",
+"ht": "6-10",
+"wt": "235",
+"born": "2002",
+"place": "Plant City, FL",
+"college": "Auburn"
+},
+{
+"name": "Jonathan Kuminga",
+"pos": "forward",
+"ht": "6-7",
+"wt": "225",
+"born": "2002",
+"place": "Goma, Democratic Republic of Congo",
+"college": ""
+},
+{
+"name": "LaMelo Ball",
+"pos": "guard",
+"ht": "6-7",
+"wt": "180",
+"born": "2001",
+"place": "Chino Hills, CA",
+"college": ""
+},
+{
+"name": "Rocco Zikarsky",
+"pos": "center",
+"ht": "7-3",
+"wt": "254",
+"born": "2006",
+"place": "",
+"college": ""
+},
+{
+"name": "Rudy Gobert",
+"pos": "center",
+"ht": "7-1",
+"wt": "258",
+"born": "1992",
+"place": "France",
+"college": ""
+},
+{
+"name": "Terrence Shannon Jr.",
+"pos": "guard",
+"ht": "6-6",
+"wt": "215",
+"born": "2000",
+"place": "Chicago, IL",
+"college": "Illinois"
+},
+{
+"name": "Trey Lyles",
+"pos": "forward",
+"ht": "6-9",
+"wt": "234",
+"born": "1995",
+"place": "Indianapolis, IN",
+"college": "Kentucky"
+},
+{
+"name": "Zyon Pullin",
+"pos": "guard",
+"ht": "6-4",
+"wt": "206",
+"born": "2001",
+"place": "Pleasant Hill, CA",
+"college": "Florida"
+}
+],
+"NOP": [
+{
+"name": "AJ Johnson",
+"pos": "guard",
+"ht": "6-5",
+"wt": "160",
+"born": "2004",
+"place": "Fresno, CA",
+"college": ""
+},
+{
+"name": "Bennedict Mathurin",
+"pos": "guard",
+"ht": "6-5",
+"wt": "210",
+"born": "2002",
+"place": "Montreal, PQ",
+"college": "Arizona"
+},
+{
+"name": "Bryce McGowens",
+"pos": "guard",
+"ht": "6-6",
+"wt": "190",
+"born": "2002",
+"place": "Pendleton, SC",
+"college": "Nebraska"
+},
+{
+"name": "DeAndre Jordan",
+"pos": "center",
+"ht": "6-11",
+"wt": "265",
+"born": "1988",
+"place": "Houston, TX",
+"college": "Texas A&M"
+},
+{
+"name": "Dejounte Murray",
+"pos": "guard",
+"ht": "6-4",
+"wt": "180",
+"born": "1996",
+"place": "Seattle, WA",
+"college": "Washington"
+},
+{
+"name": "Derik Queen",
+"pos": "center",
+"ht": "6-9",
+"wt": "250",
+"born": "2004",
+"place": "Baltimore, MD",
+"college": "Maryland"
+},
+{
+"name": "Herbert Jones",
+"pos": "forward",
+"ht": "6-7",
+"wt": "206",
+"born": "1998",
+"place": "Greensboro, AL",
+"college": "Alabama"
+},
+{
+"name": "Jaron Pierre Jr.",
+"pos": "guard",
+"ht": "6-6",
+"wt": "210",
+"born": "2002",
+"place": "New Orleans, LA",
+"college": "SMU"
+},
+{
+"name": "Jeremiah Fears",
+"pos": "guard",
+"ht": "6-3",
+"wt": "190",
+"born": "2006",
+"place": "Joliet, IL",
+"college": "Oklahoma"
+},
+{
+"name": "Jordan Poole",
+"pos": "guard",
+"ht": "6-4",
+"wt": "194",
+"born": "1999",
+"place": "Milwaukee, WI",
+"college": "Michigan"
+},
+{
+"name": "Julian Reese",
+"pos": "forward",
+"ht": "6-9",
+"wt": "252",
+"born": "2003",
+"place": "Baltimore, MD",
+"college": "Maryland"
+},
+{
+"name": "Karlo Matkovic",
+"pos": "forward",
+"ht": "6-10",
+"wt": "231",
+"born": "2001",
+"place": "",
+"college": ""
+},
+{
+"name": "Malik Dia",
+"pos": "forward",
+"ht": "6-9",
+"wt": "250",
+"born": "2004",
+"place": "Murfreesboro, TN",
+"college": "Ole Miss"
+},
+{
+"name": "Saddiq Bey",
+"pos": "forward",
+"ht": "6-8",
+"wt": "215",
+"born": "1999",
+"place": "Largo, MD",
+"college": "Villanova"
+},
+{
+"name": "Trendon Watford",
+"pos": "forward",
+"ht": "6-8",
+"wt": "237",
+"born": "2000",
+"place": "Birmingham, AL",
+"college": "LSU"
+},
+{
+"name": "Trey Murphy III",
+"pos": "forward",
+"ht": "6-8",
+"wt": "206",
+"born": "2000",
+"place": "Durham, NC",
+"college": "Virginia"
+},
+{
+"name": "Yves Missi",
+"pos": "center",
+"ht": "6-11",
+"wt": "235",
+"born": "2004",
+"place": "Yaounde, Cameroon",
+"college": "Baylor"
+},
+{
+"name": "Zion Williamson",
+"pos": "forward",
+"ht": "6-6",
+"wt": "284",
+"born": "2000",
+"place": "Salisbury, NC",
+"college": "Duke"
+}
+],
+"NYK": [
+{
+"name": "Andre Drummond",
+"pos": "center",
+"ht": "6-11",
+"wt": "279",
+"born": "1993",
+"place": "Mount Vernon, NY",
+"college": "UConn"
+},
+{
+"name": "Dalton Knecht",
+"pos": "forward",
+"ht": "6-6",
+"wt": "215",
+"born": "2001",
+"place": "Thornton, CO",
+"college": "Tennessee"
+},
+{
+"name": "Jaden Akins",
+"pos": "guard",
+"ht": "6-4",
+"wt": "195",
+"born": "2003",
+"place": "Farmington, MI",
+"college": "Michigan State"
+},
+{
+"name": "Jalen Brunson",
+"pos": "guard",
+"ht": "6-2",
+"wt": "190",
+"born": "1996",
+"place": "New Brunswick, NJ",
+"college": "Villanova"
+},
+{
+"name": "James Wiseman",
+"pos": "center",
+"ht": "6-11",
+"wt": "240",
+"born": "2001",
+"place": "Nashville, TN",
+"college": "Memphis"
+},
+{
+"name": "Jordan Clarkson",
+"pos": "guard",
+"ht": "6-5",
+"wt": "194",
+"born": "1992",
+"place": "San Antonio, TX",
+"college": "Missouri"
+},
+{
+"name": "Jose Alvarado",
+"pos": "guard",
+"ht": "6-0",
+"wt": "179",
+"born": "1998",
+"place": "Brooklyn, NY",
+"college": "Georgia Tech"
+},
+{
+"name": "Josh Hart",
+"pos": "guard",
+"ht": "6-5",
+"wt": "215",
+"born": "1995",
+"place": "Silver Spring, MD",
+"college": "Villanova"
+},
+{
+"name": "Karl-Anthony Towns",
+"pos": "center",
+"ht": "7-0",
+"wt": "248",
+"born": "1995",
+"place": "Edison, NJ",
+"college": "Kentucky"
+},
+{
+"name": "Landry Shamet",
+"pos": "guard",
+"ht": "6-5",
+"wt": "190",
+"born": "1997",
+"place": "Kansas City, MO",
+"college": "Wichita State"
+},
+{
+"name": "Mikal Bridges",
+"pos": "guard",
+"ht": "6-6",
+"wt": "209",
+"born": "1996",
+"place": "Malvern, PA",
+"college": "Villanova"
+},
+{
+"name": "Miles McBride",
+"pos": "guard",
+"ht": "6-2",
+"wt": "195",
+"born": "2000",
+"place": "Cincinnati, OH",
+"college": "West Virginia"
+},
+{
+"name": "Mohamed Diawara",
+"pos": "forward",
+"ht": "6-9",
+"wt": "225",
+"born": "2005",
+"place": "Paris, France",
+"college": ""
+},
+{
+"name": "OG Anunoby",
+"pos": "forward",
+"ht": "6-7",
+"wt": "240",
+"born": "1997",
+"place": "London, England",
+"college": "Indiana"
+},
+{
+"name": "Pacome Dadiet",
+"pos": "forward",
+"ht": "6-9",
+"wt": "210",
+"born": "2005",
+"place": "Aubagne, France",
+"college": ""
+},
+{
+"name": "Tyler Kolek",
+"pos": "guard",
+"ht": "6-2",
+"wt": "195",
+"born": "2001",
+"place": "Cumberland, RI",
+"college": "Marquette"
+},
+{
+"name": "Tyler Nickel",
+"pos": "forward",
+"ht": "6-8",
+"wt": "217",
+"born": "2003",
+"place": "Harrisonburg, VA",
+"college": "Vanderbilt"
+}
+],
+"OKC": [
+{
+"name": "Aday Mara",
+"pos": "center",
+"ht": "7-3",
+"wt": "262",
+"born": "2005",
+"place": "Zaragoza, Spain",
+"college": "Michigan"
+},
+{
+"name": "Ajay Mitchell",
+"pos": "guard",
+"ht": "6-4",
+"wt": "190",
+"born": "2002",
+"place": "Liege, Belgium",
+"college": "UC Santa Barbara"
+},
+{
+"name": "Alex Caruso",
+"pos": "guard",
+"ht": "6-5",
+"wt": "186",
+"born": "1994",
+"place": "College Station, TX",
+"college": "Texas A&M"
+},
+{
+"name": "Bennett Stirtz",
+"pos": "guard",
+"ht": "6-4",
+"wt": "190",
+"born": "2003",
+"place": "Liberty, MO",
+"college": "Iowa"
+},
+{
+"name": "Brooks Barnhizer",
+"pos": "forward",
+"ht": "6-6",
+"wt": "226",
+"born": "2002",
+"place": "Lafayette, IN",
+"college": "Northwestern"
+},
+{
+"name": "Cason Wallace",
+"pos": "guard",
+"ht": "6-3",
+"wt": "195",
+"born": "2003",
+"place": "Dallas, TX",
+"college": "Kentucky"
+},
+{
+"name": "Chet Holmgren",
+"pos": "center",
+"ht": "7-1",
+"wt": "208",
+"born": "2002",
+"place": "Minneapolis, MN",
+"college": "Gonzaga"
+},
+{
+"name": "Isaiah Hartenstein",
+"pos": "center",
+"ht": "7-0",
+"wt": "250",
+"born": "1998",
+"place": "Eugene, OR",
+"college": ""
+},
+{
+"name": "Jalen Williams",
+"pos": "guard",
+"ht": "6-5",
+"wt": "211",
+"born": "2001",
+"place": "Gilbert, AZ",
+"college": "Santa Clara"
+},
+{
+"name": "Jared McCain",
+"pos": "guard",
+"ht": "6-3",
+"wt": "195",
+"born": "2004",
+"place": "Sacramento, CA",
+"college": "Duke"
+},
+{
+"name": "Jaylin Williams",
+"pos": "forward",
+"ht": "6-9",
+"wt": "240",
+"born": "2002",
+"place": "Fort Smith, AR",
+"college": "Arkansas"
+},
+{
+"name": "Josh Dix",
+"pos": "guard",
+"ht": "6-5",
+"wt": "206",
+"born": "2004",
+"place": "Council Bluffs, IA",
+"college": "Creighton"
+},
+{
+"name": "Kenrich Williams",
+"pos": "guard",
+"ht": "6-7",
+"wt": "210",
+"born": "1994",
+"place": "Waco, TX",
+"college": "TCU"
+},
+{
+"name": "Micah Peavy",
+"pos": "guard",
+"ht": "6-7",
+"wt": "220",
+"born": "2001",
+"place": "Cibolo, TX",
+"college": "Georgetown"
+},
+{
+"name": "Nikola Topic",
+"pos": "guard",
+"ht": "6-6",
+"wt": "200",
+"born": "2005",
+"place": "",
+"college": ""
+},
+{
+"name": "Nique Clifford",
+"pos": "guard",
+"ht": "6-5",
+"wt": "175",
+"born": "2002",
+"place": "Colorado Springs, CO",
+"college": "Colorado State"
+},
+{
+"name": "Shai Gilgeous-Alexander",
+"pos": "guard",
+"ht": "6-6",
+"wt": "195",
+"born": "1998",
+"place": "Toronto, ON",
+"college": "Kentucky"
+},
+{
+"name": "Thomas Sorber",
+"pos": "center",
+"ht": "6-9",
+"wt": "250",
+"born": "2005",
+"place": "Trenton, NJ",
+"college": "Georgetown"
+}
+],
+"ORL": [
+{
+"name": "Alex Morales",
+"pos": "guard",
+"ht": "6-6",
+"wt": "180",
+"born": "1997",
+"place": "Paterson, NJ",
+"college": "Wagner"
+},
+{
+"name": "Anthony Black",
+"pos": "guard",
+"ht": "6-7",
+"wt": "200",
+"born": "2004",
+"place": "Duncanville, TX",
+"college": "Arkansas"
+},
+{
+"name": "Colin Castleton",
+"pos": "center",
+"ht": "6-10",
+"wt": "250",
+"born": "2000",
+"place": "Deland, FL",
+"college": "Florida"
+},
+{
+"name": "Desmond Bane",
+"pos": "guard",
+"ht": "6-6",
+"wt": "215",
+"born": "1998",
+"place": "Richmond, IN",
+"college": "TCU"
+},
+{
+"name": "Franz Wagner",
+"pos": "forward",
+"ht": "6-10",
+"wt": "220",
+"born": "2001",
+"place": "Berlin, Germany",
+"college": "Michigan"
+},
+{
+"name": "Goga Bitadze",
+"pos": "center",
+"ht": "6-11",
+"wt": "250",
+"born": "1999",
+"place": "Sagarejo, Georgia",
+"college": ""
+},
+{
+"name": "Izaiyah Nelson",
+"pos": "forward",
+"ht": "6-8",
+"wt": "219",
+"born": "2003",
+"place": "Marietta, GA",
+"college": "South Florida"
+},
+{
+"name": "Jalen Suggs",
+"pos": "guard",
+"ht": "6-5",
+"wt": "205",
+"born": "2001",
+"place": "Saint Paul, MN",
+"college": "Gonzaga"
+},
+{
+"name": "Jamal Cain",
+"pos": "forward",
+"ht": "6-7",
+"wt": "191",
+"born": "1999",
+"place": "Pontiac, MI",
+"college": "Oakland"
+},
+{
+"name": "Jase Richardson",
+"pos": "guard",
+"ht": "6-1",
+"wt": "180",
+"born": "2005",
+"place": "Denver, CO",
+"college": "Michigan State"
+},
+{
+"name": "Jevon Carter",
+"pos": "guard",
+"ht": "6-0",
+"wt": "200",
+"born": "1995",
+"place": "Maywood, IL",
+"college": "West Virginia"
+},
+{
+"name": "Jonathan Isaac",
+"pos": "forward",
+"ht": "6-10",
+"wt": "230",
+"born": "1997",
+"place": "Naples, FL",
+"college": "Florida State"
+},
+{
+"name": "Kevin Porter Jr.",
+"pos": "guard",
+"ht": "6-5",
+"wt": "203",
+"born": "2000",
+"place": "Seattle, WA",
+"college": "USC"
+},
+{
+"name": "Nikola Vucevic",
+"pos": "center",
+"ht": "6-9",
+"wt": "260",
+"born": "1990",
+"place": "Simi Valley, CA",
+"college": "USC"
+},
+{
+"name": "Noah Penda",
+"pos": "forward",
+"ht": "6-7",
+"wt": "215",
+"born": "2005",
+"place": "Paris, France",
+"college": ""
+},
+{
+"name": "Paolo Banchero",
+"pos": "forward",
+"ht": "6-10",
+"wt": "250",
+"born": "2002",
+"place": "Seattle, WA",
+"college": "Duke"
+},
+{
+"name": "Tristan da Silva",
+"pos": "forward",
+"ht": "6-8",
+"wt": "217",
+"born": "2001",
+"place": "Munich, Germany",
+"college": "Colorado"
+},
+{
+"name": "Wendell Carter Jr.",
+"pos": "center",
+"ht": "6-10",
+"wt": "270",
+"born": "1999",
+"place": "Atlanta, GA",
+"college": "Duke"
+}
+],
+"PHI": [
+{
+"name": "Adem Bona",
+"pos": "center",
+"ht": "6-10",
+"wt": "239",
+"born": "2003",
+"place": "Ebonyi State, Nigeria",
+"college": "UCLA"
+},
+{
+"name": "Anfernee Simons",
+"pos": "guard",
+"ht": "6-4",
+"wt": "206",
+"born": "1999",
+"place": "Altamonte Springs, FL",
+"college": ""
+},
+{
+"name": "Ariel Hukporti",
+"pos": "center",
+"ht": "7-0",
+"wt": "258",
+"born": "2002",
+"place": "Frankfurt, Germany",
+"college": ""
+},
+{
+"name": "Caleb Love",
+"pos": "guard",
+"ht": "6-3",
+"wt": "214",
+"born": "2001",
+"place": "Saint Louis, MO",
+"college": "Arizona"
+},
+{
+"name": "Dean Wade",
+"pos": "forward",
+"ht": "6-9",
+"wt": "223",
+"born": "1996",
+"place": "Wichita, KS",
+"college": "Kansas State"
+},
+{
+"name": "Dominick Barlow",
+"pos": "forward",
+"ht": "6-9",
+"wt": "238",
+"born": "2003",
+"place": "",
+"college": ""
+},
+{
+"name": "Jabari Walker",
+"pos": "forward",
+"ht": "6-7",
+"wt": "240",
+"born": "2002",
+"place": "Inglewood, CA",
+"college": "Colorado"
+},
+{
+"name": "Jaylen Brown",
+"pos": "guard",
+"ht": "6-6",
+"wt": "223",
+"born": "1996",
+"place": "Marietta, GA",
+"college": "California"
+},
+{
+"name": "Joel Embiid",
+"pos": "center",
+"ht": "7-0",
+"wt": "270",
+"born": "1994",
+"place": "Yaounde, Cameroon",
+"college": "Kansas"
+},
+{
+"name": "Justin Edwards",
+"pos": "forward",
+"ht": "6-7",
+"wt": "222",
+"born": "2003",
+"place": "Philadelphia, PA",
+"college": "Kentucky"
+},
+{
+"name": "Kentavious Caldwell-Pope",
+"pos": "guard",
+"ht": "6-5",
+"wt": "213",
+"born": "1993",
+"place": "Thomaston, GA",
+"college": "Georgia"
+},
+{
+"name": "Labaron Philon Jr.",
+"pos": "guard",
+"ht": "6-3",
+"wt": "179",
+"born": "2005",
+"place": "Mobile, AL",
+"college": "Alabama"
+},
+{
+"name": "LeBron James",
+"pos": "forward",
+"ht": "6-9",
+"wt": "250",
+"born": "1984",
+"place": "Akron, OH",
+"college": ""
+},
+{
+"name": "Rayan Rupert",
+"pos": "guard",
+"ht": "6-7",
+"wt": "207",
+"born": "2004",
+"place": "Paris, France",
+"college": ""
+},
+{
+"name": "Tacko Fall",
+"pos": "center",
+"ht": "7-6",
+"wt": "299",
+"born": "1995",
+"place": "Dakar, Senegal",
+"college": "UCF"
+},
+{
+"name": "Tyrese Maxey",
+"pos": "guard",
+"ht": "6-2",
+"wt": "204",
+"born": "2000",
+"place": "Garland, TX",
+"college": "Kentucky"
+},
+{
+"name": "VJ Edgecombe",
+"pos": "guard",
+"ht": "6-5",
+"wt": "180",
+"born": "2005",
+"place": "Bimini, Bahamas",
+"college": "Baylor"
+}
+],
+"PHX": [
+{
+"name": "Collin Gillespie",
+"pos": "guard",
+"ht": "6-1",
+"wt": "195",
+"born": "1999",
+"place": "Huntingdon Valley, PA",
+"college": "Villanova"
+},
+{
+"name": "Devin Booker",
+"pos": "guard",
+"ht": "6-5",
+"wt": "206",
+"born": "1996",
+"place": "Grand Rapids, MI",
+"college": "Kentucky"
+},
+{
+"name": "Dillon Brooks",
+"pos": "forward",
+"ht": "6-7",
+"wt": "225",
+"born": "1996",
+"place": "Mississauga, ON",
+"college": "Oregon"
+},
+{
+"name": "Drew Timme",
+"pos": "forward",
+"ht": "6-10",
+"wt": "235",
+"born": "2000",
+"place": "Richardson, TX",
+"college": "Gonzaga"
+},
+{
+"name": "Duop Reath",
+"pos": "center",
+"ht": "6-9",
+"wt": "245",
+"born": "1996",
+"place": "Perth, WAS",
+"college": "LSU"
+},
+{
+"name": "Jalen Green",
+"pos": "guard",
+"ht": "6-4",
+"wt": "186",
+"born": "2002",
+"place": "Merced, CA",
+"college": ""
+},
+{
+"name": "Jamaree Bouyea",
+"pos": "guard",
+"ht": "6-2",
+"wt": "180",
+"born": "1999",
+"place": "Seaside, CA",
+"college": "San Francisco"
+},
+{
+"name": "Jordan Goodwin",
+"pos": "guard",
+"ht": "6-3",
+"wt": "215",
+"born": "1998",
+"place": "Centreville, IL",
+"college": "Saint Louis"
+},
+{
+"name": "Khaman Maluach",
+"pos": "center",
+"ht": "7-2",
+"wt": "250",
+"born": "2006",
+"place": "Rumbek, South Sudan",
+"college": "Duke"
+},
+{
+"name": "Koa Peat",
+"pos": "forward",
+"ht": "6-8",
+"wt": "245",
+"born": "2007",
+"place": "Chandler, AZ",
+"college": "Arizona"
+},
+{
+"name": "Luke Kennard",
+"pos": "guard",
+"ht": "6-5",
+"wt": "206",
+"born": "1996",
+"place": "Middletown, OH",
+"college": "Duke"
+},
+{
+"name": "Mark Williams",
+"pos": "center",
+"ht": "7-1",
+"wt": "240",
+"born": "2001",
+"place": "Virginia Beach, VA",
+"college": "Duke"
+},
+{
+"name": "Miles Bridges",
+"pos": "forward",
+"ht": "6-7",
+"wt": "225",
+"born": "1998",
+"place": "Flint, MI",
+"college": "Michigan State"
+},
+{
+"name": "Oso Ighodaro",
+"pos": "forward",
+"ht": "6-11",
+"wt": "235",
+"born": "2002",
+"place": "Chandler, AZ",
+"college": "Marquette"
+},
+{
+"name": "Pat Spencer",
+"pos": "guard",
+"ht": "6-2",
+"wt": "205",
+"born": "1996",
+"place": "Davidsonville, MD",
+"college": "Northwestern"
+},
+{
+"name": "Rasheer Fleming",
+"pos": "forward",
+"ht": "6-9",
+"wt": "240",
+"born": "2004",
+"place": "Camden, NJ",
+"college": "Saint Joseph's"
+},
+{
+"name": "Ryan Dunn",
+"pos": "forward",
+"ht": "6-7",
+"wt": "216",
+"born": "2003",
+"place": "Freeport, NY",
+"college": "Virginia"
+}
+],
+"POR": [
+{
+"name": "Branden Carlson",
+"pos": "center",
+"ht": "7-0",
+"wt": "220",
+"born": "1999",
+"place": "South Jordan, UT",
+"college": "Utah"
+},
+{
+"name": "Chris Youngblood",
+"pos": "guard",
+"ht": "6-4",
+"wt": "221",
+"born": "2002",
+"place": "Tuscaloosa, AL",
+"college": "Alabama"
+},
+{
+"name": "Damian Lillard",
+"pos": "guard",
+"ht": "6-2",
+"wt": "200",
+"born": "1990",
+"place": "Oakland, CA",
+"college": "Weber State"
+},
+{
+"name": "Deni Avdija",
+"pos": "forward",
+"ht": "6-8",
+"wt": "228",
+"born": "2001",
+"place": "Tel Aviv, Israel",
+"college": ""
+},
+{
+"name": "Donovan Clingan",
+"pos": "center",
+"ht": "7-2",
+"wt": "280",
+"born": "2004",
+"place": "Bristol, CT",
+"college": "UConn"
+},
+{
+"name": "Ja Morant",
+"pos": "guard",
+"ht": "6-2",
+"wt": "174",
+"born": "1999",
+"place": "Dalzell, SC",
+"college": "Murray State"
+},
+{
+"name": "Jayson Kent",
+"pos": "guard",
+"ht": "6-8",
+"wt": "215",
+"born": "2002",
+"place": "Oak Forest, IL",
+"college": "Texas"
+},
+{
+"name": "John Tonje",
+"pos": "forward",
+"ht": "6-5",
+"wt": "225",
+"born": "2001",
+"place": "Omaha, NE",
+"college": "Wisconsin"
+},
+{
+"name": "Jrue Holiday",
+"pos": "guard",
+"ht": "6-4",
+"wt": "220",
+"born": "1990",
+"place": "Chatsworth, CA",
+"college": "UCLA"
+},
+{
+"name": "Micah Potter",
+"pos": "center",
+"ht": "6-9",
+"wt": "248",
+"born": "1998",
+"place": "Mentor, OH",
+"college": "Wisconsin"
+},
+{
+"name": "Robert Williams III",
+"pos": "center",
+"ht": "6-9",
+"wt": "249",
+"born": "1997",
+"place": "Shreveport, LA",
+"college": "Texas A&M"
+},
+{
+"name": "Scoot Henderson",
+"pos": "guard",
+"ht": "6-3",
+"wt": "207",
+"born": "2004",
+"place": "Marietta, GA",
+"college": ""
+},
+{
+"name": "Shaedon Sharpe",
+"pos": "guard",
+"ht": "6-5",
+"wt": "210",
+"born": "2003",
+"place": "London, ON",
+"college": "Kentucky"
+},
+{
+"name": "Sidy Cissoko",
+"pos": "guard",
+"ht": "6-6",
+"wt": "220",
+"born": "2004",
+"place": "Paris, France",
+"college": ""
+},
+{
+"name": "Toumani Camara",
+"pos": "forward",
+"ht": "6-7",
+"wt": "230",
+"born": "2000",
+"place": "Brussels, Belgium",
+"college": "Dayton"
+},
+{
+"name": "Vit Krejci",
+"pos": "guard",
+"ht": "6-8",
+"wt": "195",
+"born": "2000",
+"place": "Czech Republic",
+"college": ""
+},
+{
+"name": "Yang Hansen",
+"pos": "center",
+"ht": "7-1",
+"wt": "270",
+"born": "2005",
+"place": "",
+"college": ""
+}
+],
+"SAC": [
+{
+"name": "Alex Karaban",
+"pos": "forward",
+"ht": "6-7",
+"wt": "225",
+"born": "2002",
+"place": "Southborough, MA",
+"college": "UConn"
+},
+{
+"name": "Ben Simmons",
+"pos": "guard",
+"ht": "6-10",
+"wt": "240",
+"born": "1996",
+"place": "Melbourne, VIC",
+"college": "LSU"
+},
+{
+"name": "Daeqwon Plowden",
+"pos": "guard",
+"ht": "6-6",
+"wt": "216",
+"born": "1998",
+"place": "Philadelphia, PA",
+"college": "Bowling Green"
+},
+{
+"name": "Darius Acuff Jr.",
+"pos": "guard",
+"ht": "6-2",
+"wt": "186",
+"born": "2006",
+"place": "Detroit, MI",
+"college": "Arkansas"
+},
+{
+"name": "De'Andre Hunter",
+"pos": "forward",
+"ht": "6-7",
+"wt": "221",
+"born": "1997",
+"place": "Philadelphia, PA",
+"college": "Virginia"
+},
+{
+"name": "Domantas Sabonis",
+"pos": "forward",
+"ht": "6-10",
+"wt": "240",
+"born": "1996",
+"place": "Kaunas, Lithuania",
+"college": "Gonzaga"
+},
+{
+"name": "Dylan Cardwell",
+"pos": "center",
+"ht": "6-10",
+"wt": "255",
+"born": "2001",
+"place": "Augusta, GA",
+"college": "Auburn"
+},
+{
+"name": "Emanuel Sharp",
+"pos": "guard",
+"ht": "6-3",
+"wt": "208",
+"born": "2004",
+"place": "Tel Aviv, Israel",
+"college": "Houston"
+},
+{
+"name": "Gabe Vincent",
+"pos": "guard",
+"ht": "6-2",
+"wt": "200",
+"born": "1996",
+"place": "Modesto, CA",
+"college": "UC Santa Barbara"
+},
+{
+"name": "Jonathan Mogbo",
+"pos": "forward",
+"ht": "6-9",
+"wt": "225",
+"born": "2001",
+"place": "West Palm Beach, FL",
+"college": "San Francisco"
+},
+{
+"name": "Keegan Murray",
+"pos": "forward",
+"ht": "6-8",
+"wt": "225",
+"born": "2000",
+"place": "Cedar Rapids, IA",
+"college": "Iowa"
+},
+{
+"name": "Leaky Black",
+"pos": "forward",
+"ht": "6-6",
+"wt": "209",
+"born": "1999",
+"place": "Concord, NC",
+"college": "North Carolina"
+},
+{
+"name": "Malik Monk",
+"pos": "guard",
+"ht": "6-3",
+"wt": "200",
+"born": "1998",
+"place": "Lepanto, AR",
+"college": "Kentucky"
+},
+{
+"name": "Mason Plumlee",
+"pos": "center",
+"ht": "7-0",
+"wt": "254",
+"born": "1990",
+"place": "Fort Wayne, IN",
+"college": "Duke"
+},
+{
+"name": "Maxime Raynaud",
+"pos": "center",
+"ht": "7-1",
+"wt": "250",
+"born": "2003",
+"place": "Paris, France",
+"college": "Stanford"
+},
+{
+"name": "Precious Achiuwa",
+"pos": "forward",
+"ht": "6-8",
+"wt": "243",
+"born": "1999",
+"place": "Queens, NY",
+"college": "Memphis"
+},
+{
+"name": "Sean Pedulla",
+"pos": "guard",
+"ht": "6-1",
+"wt": "195",
+"born": "2002",
+"place": "Edmond, OK",
+"college": "Ole Miss"
+},
+{
+"name": "Zach LaVine",
+"pos": "guard",
+"ht": "6-5",
+"wt": "200",
+"born": "1995",
+"place": "Seattle, WA",
+"college": "UCLA"
+}
+],
+"SAS": [
+{
+"name": "Carter Bryant",
+"pos": "forward",
+"ht": "6-7",
+"wt": "230",
+"born": "2005",
+"place": "Riverside, CA",
+"college": "Arizona"
+},
+{
+"name": "David Jones Garcia",
+"pos": "forward",
+"ht": "6-4",
+"wt": "215",
+"born": "2001",
+"place": "Santo Domingo, Dominican Republic",
+"college": "Memphis"
+},
+{
+"name": "De'Aaron Fox",
+"pos": "guard",
+"ht": "6-3",
+"wt": "190",
+"born": "1997",
+"place": "Houston, TX",
+"college": "Kentucky"
+},
+{
+"name": "Devin Vassell",
+"pos": "guard",
+"ht": "6-5",
+"wt": "205",
+"born": "2000",
+"place": "Suwanee, GA",
+"college": "Florida State"
+},
+{
+"name": "Dylan Harper",
+"pos": "guard",
+"ht": "6-5",
+"wt": "220",
+"born": "2006",
+"place": "Franklin Lakes, NJ",
+"college": "Rutgers"
+},
+{
+"name": "Harrison Barnes",
+"pos": "forward",
+"ht": "6-8",
+"wt": "225",
+"born": "1992",
+"place": "Ames, IA",
+"college": "North Carolina"
+},
+{
+"name": "Ja'Kobi Gillespie",
+"pos": "guard",
+"ht": "6-1",
+"wt": "180",
+"born": "2004",
+"place": "Greeneville, TN",
+"college": "Tennessee"
+},
+{
+"name": "Jayden Quaintance",
+"pos": "forward",
+"ht": "6-10",
+"wt": "255",
+"born": "2007",
+"place": "Cleveland, OH",
+"college": "Kentucky"
+},
+{
+"name": "Jordan McLaughlin",
+"pos": "guard",
+"ht": "6-0",
+"wt": "180",
+"born": "1996",
+"place": "Etiwanda, CA",
+"college": "USC"
+},
+{
+"name": "Julian Champagnie",
+"pos": "forward",
+"ht": "6-7",
+"wt": "215",
+"born": "2001",
+"place": "Brooklyn, NY",
+"college": "St. John's"
+},
+{
+"name": "Keldon Johnson",
+"pos": "forward",
+"ht": "6-6",
+"wt": "215",
+"born": "1999",
+"place": "South Hill, VA",
+"college": "Kentucky"
+},
+{
+"name": "Luke Kornet",
+"pos": "center",
+"ht": "7-1",
+"wt": "270",
+"born": "1995",
+"place": "Lantana, TX",
+"college": "Vanderbilt"
+},
+{
+"name": "Maliq Brown",
+"pos": "forward",
+"ht": "6-9",
+"wt": "235",
+"born": "2003",
+"place": "Culpeper, VA",
+"college": "Duke"
+},
+{
+"name": "Stephon Castle",
+"pos": "guard",
+"ht": "6-6",
+"wt": "220",
+"born": "2004",
+"place": "Covington, GA",
+"college": "UConn"
+},
+{
+"name": "Tarris Reed Jr.",
+"pos": "center",
+"ht": "6-10",
+"wt": "270",
+"born": "2003",
+"place": "Saint Louis, MO",
+"college": "UConn"
+},
+{
+"name": "Tobias Harris",
+"pos": "forward",
+"ht": "6-8",
+"wt": "230",
+"born": "1992",
+"place": "Dix Hills, NY",
+"college": "Tennessee"
+},
+{
+"name": "Victor Wembanyama",
+"pos": "forward",
+"ht": "7-4",
+"wt": "240",
+"born": "2004",
+"place": "Paris, France",
+"college": ""
+}
+],
+"TOR": [
+{
+"name": "Alijah Martin",
+"pos": "guard",
+"ht": "6-2",
+"wt": "212",
+"born": "2001",
+"place": "Summit, MS",
+"college": "Florida"
+},
+{
+"name": "Allen Graves",
+"pos": "forward",
+"ht": "6-8",
+"wt": "225",
+"born": "2006",
+"place": "Ponchatoula, LA",
+"college": "Santa Clara"
+},
+{
+"name": "Collin Murray-Boyles",
+"pos": "forward",
+"ht": "6-7",
+"wt": "245",
+"born": "2005",
+"place": "Columbia, SC",
+"college": "South Carolina"
+},
+{
+"name": "Immanuel Quickley",
+"pos": "guard",
+"ht": "6-2",
+"wt": "190",
+"born": "1999",
+"place": "Havre De Grace, MD",
+"college": "Kentucky"
+},
+{
+"name": "Ja'Kobe Walter",
+"pos": "guard",
+"ht": "6-4",
+"wt": "180",
+"born": "2004",
+"place": "Mckinney, TX",
+"college": "Baylor"
+},
+{
+"name": "Jaden Bradley",
+"pos": "guard",
+"ht": "6-3",
+"wt": "205",
+"born": "2003",
+"place": "Rochester, NY",
+"college": "Arizona"
+},
+{
+"name": "Jakob Poeltl",
+"pos": "center",
+"ht": "7-0",
+"wt": "253",
+"born": "1995",
+"place": "Vienna, Austria",
+"college": "Utah"
+},
+{
+"name": "Jamal Shead",
+"pos": "guard",
+"ht": "6-1",
+"wt": "200",
+"born": "2002",
+"place": "Manor, TX",
+"college": "Houston"
+},
+{
+"name": "Jamison Battle",
+"pos": "forward",
+"ht": "6-7",
+"wt": "220",
+"born": "2001",
+"place": "Robbinsdale, MN",
+"college": "Ohio State"
+},
+{
+"name": "Kawhi Leonard",
+"pos": "forward",
+"ht": "6-6",
+"wt": "225",
+"born": "1991",
+"place": "Los Angeles, CA",
+"college": "San Diego State"
+},
+{
+"name": "Kevin McCullar Jr.",
+"pos": "guard",
+"ht": "6-6",
+"wt": "210",
+"born": "2001",
+"place": "San Antonio, TX",
+"college": "Kansas"
+},
+{
+"name": "Kyle Anderson",
+"pos": "forward",
+"ht": "6-8",
+"wt": "230",
+"born": "1993",
+"place": "Fairview, NJ",
+"college": "UCLA"
+},
+{
+"name": "Malachi Smith",
+"pos": "guard",
+"ht": "6-4",
+"wt": "205",
+"born": "1999",
+"place": "Belleville, IL",
+"college": "Gonzaga"
+},
+{
+"name": "Nate Bittle",
+"pos": "center",
+"ht": "7-0",
+"wt": "250",
+"born": "2003",
+"place": "Central Point, OR",
+"college": "Oregon"
+},
+{
+"name": "RJ Barrett",
+"pos": "forward",
+"ht": "6-6",
+"wt": "214",
+"born": "2000",
+"place": "Toronto, ON",
+"college": "Duke"
+},
+{
+"name": "Scottie Barnes",
+"pos": "forward",
+"ht": "6-8",
+"wt": "237",
+"born": "2001",
+"place": "West Palm Beach, FL",
+"college": "Florida State"
+},
+{
+"name": "Trayce Jackson-Davis",
+"pos": "forward",
+"ht": "6-9",
+"wt": "245",
+"born": "2000",
+"place": "Greenwood, IN",
+"college": "Indiana"
+}
+],
+"UTA": [
+{
+"name": "Ace Bailey",
+"pos": "guard",
+"ht": "6-9",
+"wt": "200",
+"born": "2006",
+"place": "Chattanooga, TN",
+"college": "Rutgers"
+},
+{
+"name": "Brice Sensabaugh",
+"pos": "forward",
+"ht": "6-6",
+"wt": "235",
+"born": "2003",
+"place": "Orlando, FL",
+"college": "Ohio State"
+},
+{
+"name": "Cam Thomas",
+"pos": "guard",
+"ht": "6-3",
+"wt": "210",
+"born": "2001",
+"place": "Chesapeake, VA",
+"college": "LSU"
+},
+{
+"name": "Darryn Peterson",
+"pos": "guard",
+"ht": "6-5",
+"wt": "199",
+"born": "2007",
+"place": "Canton, OH",
+"college": "Kansas"
+},
+{
+"name": "Harrison Ingram",
+"pos": "forward",
+"ht": "6-5",
+"wt": "230",
+"born": "2002",
+"place": "Dallas, TX",
+"college": "North Carolina"
+},
+{
+"name": "Isaiah Collier",
+"pos": "guard",
+"ht": "6-4",
+"wt": "210",
+"born": "2004",
+"place": "Atlanta, GA",
+"college": "USC"
+},
+{
+"name": "Jaren Jackson Jr.",
+"pos": "forward",
+"ht": "6-10",
+"wt": "242",
+"born": "1999",
+"place": "Plainfield, NJ",
+"college": "Michigan State"
+},
+{
+"name": "Jaxson Hayes",
+"pos": "center",
+"ht": "7-0",
+"wt": "220",
+"born": "2000",
+"place": "Norman, OK",
+"college": "Texas"
+},
+{
+"name": "Jonas Aidoo",
+"pos": "center",
+"ht": "6-11",
+"wt": "240",
+"born": "2002",
+"place": "Durham, NC",
+"college": "Arkansas"
+},
+{
+"name": "Josh Green",
+"pos": "guard",
+"ht": "6-6",
+"wt": "200",
+"born": "2000",
+"place": "Sydney, NSW",
+"college": "Arizona"
+},
+{
+"name": "Josh Okogie",
+"pos": "guard",
+"ht": "6-4",
+"wt": "213",
+"born": "1998",
+"place": "Lagos, Nigeria",
+"college": "Georgia Tech"
+},
+{
+"name": "Jusuf Nurkic",
+"pos": "center",
+"ht": "6-11",
+"wt": "290",
+"born": "1994",
+"place": "Tuzla, Bosnia & Herzegovina",
+"college": ""
+},
+{
+"name": "Keyonte George",
+"pos": "guard",
+"ht": "6-4",
+"wt": "185",
+"born": "2003",
+"place": "Lewisville, TX",
+"college": "Baylor"
+},
+{
+"name": "Kobe Bufkin",
+"pos": "guard",
+"ht": "6-4",
+"wt": "195",
+"born": "2003",
+"place": "Grand Rapids, MI",
+"college": "Michigan"
+},
+{
+"name": "Kyle Filipowski",
+"pos": "forward",
+"ht": "6-11",
+"wt": "250",
+"born": "2003",
+"place": "Westtown, NY",
+"college": "Duke"
+},
+{
+"name": "Lauri Markkanen",
+"pos": "forward",
+"ht": "7-1",
+"wt": "240",
+"born": "1997",
+"place": "Jyvaskyla, Finland",
+"college": "Arizona"
+},
+{
+"name": "Mo Bamba",
+"pos": "center",
+"ht": "7-0",
+"wt": "231",
+"born": "1998",
+"place": "Harlem, NY",
+"college": "Texas"
+},
+{
+"name": "Svi Mykhailiuk",
+"pos": "guard",
+"ht": "6-7",
+"wt": "205",
+"born": "1997",
+"place": "Cherkasy, Ukraine",
+"college": "Kansas"
+}
+],
+"WAS": [
+{
+"name": "AJ Dybantsa",
+"pos": "forward",
+"ht": "6-9",
+"wt": "217",
+"born": "2007",
+"place": "Brockton, MA",
+"college": "BYU"
+},
+{
+"name": "Alex Sarr",
+"pos": "center",
+"ht": "7-0",
+"wt": "205",
+"born": "2005",
+"place": "Bordeaux, France",
+"college": ""
+},
+{
+"name": "Anthony Davis",
+"pos": "forward",
+"ht": "6-10",
+"wt": "253",
+"born": "1993",
+"place": "Chicago, IL",
+"college": "Kentucky"
+},
+{
+"name": "Anthony Gill",
+"pos": "forward",
+"ht": "6-7",
+"wt": "230",
+"born": "1992",
+"place": "High Point, NC",
+"college": "Virginia"
+},
+{
+"name": "Bilal Coulibaly",
+"pos": "guard",
+"ht": "6-7",
+"wt": "195",
+"born": "2004",
+"place": "Saint-Cloud, France",
+"college": ""
+},
+{
+"name": "Bub Carrington",
+"pos": "guard",
+"ht": "6-4",
+"wt": "190",
+"born": "2005",
+"place": "Baltimore, MD",
+"college": "Pittsburgh"
+},
+{
+"name": "Deandre Ayton",
+"pos": "center",
+"ht": "7-0",
+"wt": "252",
+"born": "1998",
+"place": "Nassau, Bahamas",
+"college": "Arizona"
+},
+{
+"name": "Felix Okpara",
+"pos": "forward",
+"ht": "6-11",
+"wt": "237",
+"born": "2004",
+"place": "Lagos, Nigeria",
+"college": "Tennessee"
+},
+{
+"name": "Jamir Watkins",
+"pos": "guard",
+"ht": "6-6",
+"wt": "210",
+"born": "2001",
+"place": "Trenton, NJ",
+"college": "Florida State"
+},
+{
+"name": "Justin Champagnie",
+"pos": "forward",
+"ht": "6-6",
+"wt": "206",
+"born": "2001",
+"place": "Brooklyn, NY",
+"college": "Pittsburgh"
+},
+{
+"name": "Khris Middleton",
+"pos": "forward",
+"ht": "6-7",
+"wt": "222",
+"born": "1991",
+"place": "Charleston, SC",
+"college": "Texas A&M"
+},
+{
+"name": "Kyshawn George",
+"pos": "forward",
+"ht": "6-8",
+"wt": "200",
+"born": "2003",
+"place": "Monthey, Switzerland",
+"college": "Miami"
+},
+{
+"name": "Reece Beekman",
+"pos": "guard",
+"ht": "6-3",
+"wt": "190",
+"born": "2001",
+"place": "Milwaukee, WI",
+"college": "Virginia"
+},
+{
+"name": "Trae Young",
+"pos": "guard",
+"ht": "6-2",
+"wt": "164",
+"born": "1998",
+"place": "Lubbock, TX",
+"college": "Oklahoma"
+},
+{
+"name": "Tre Johnson",
+"pos": "guard",
+"ht": "6-5",
+"wt": "190",
+"born": "2006",
+"place": "Garland, TX",
+"college": "Texas"
+},
+{
+"name": "Tre Mann",
+"pos": "guard",
+"ht": "6-4",
+"wt": "178",
+"born": "2001",
+"place": "Gainesville, FL",
+"college": "Florida"
+},
+{
+"name": "Tristan Vukcevic",
+"pos": "forward",
+"ht": "7-0",
+"wt": "220",
+"born": "2003",
+"place": "Siena, Italy",
+"college": ""
+},
+{
+"name": "Will Riley",
+"pos": "guard",
+"ht": "6-9",
+"wt": "180",
+"born": "2006",
+"place": "Kitchener, ON",
+"college": "Illinois"
+}
+]
+}
+}

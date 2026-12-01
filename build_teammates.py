@@ -16,6 +16,7 @@ Set your live origin with:    python build_teammates.py --site https://hoopsmati
 """
 import csv, json, os, argparse, unicodedata, re, html, hashlib, datetime
 from collections import defaultdict, Counter
+import seo_pages
 
 SCORES = {
     "Most Valuable Player": 10, "Finals MVP": 10,
@@ -294,6 +295,10 @@ h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--te
 .mate b{font-weight:600;font-size:.98rem}
 .accs{list-style:none;display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.4rem}
 .accs li{font-family:'JetBrains Mono',monospace;font-size:.7rem;font-weight:600;padding:.15rem .5rem;border-radius:5px;background:var(--accent-dim);color:#1d4ed8}
+.summary{font-size:.98rem;line-height:1.6;margin-bottom:1.2rem}
+.mline{font-size:.85rem;color:var(--text-secondary);margin-top:.25rem}
+.seasons{list-style:none;display:flex;flex-direction:column;gap:.5rem;margin-bottom:1.5rem;font-size:.9rem}
+.helped{font-size:.9rem;line-height:1.6;margin-top:1.5rem}
 .empty{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1rem;color:var(--text-secondary);font-size:.9rem}
 .foot{font-size:.72rem;color:var(--text-secondary);margin-top:1.6rem;font-family:'JetBrains Mono',monospace;line-height:1.7}
 .contact{max-width:760px;margin:0 auto;padding:0 1rem 2rem;text-align:center;font-size:.75rem;color:var(--text-secondary);line-height:1.7}
@@ -320,7 +325,7 @@ FOOT = ("Teammates Score adds up the accolades of every teammate a player shared
         "All-NBA 1st 4, DPOY 4, All-NBA 2nd 3, 3rd 2, All-Star &amp; All-D 1st 1, down to All-Rookie 2nd 0.125. "
         "A teammate's MVP already covers his All-NBA selection that season (and DPOY covers All-Defensive), so those aren't counted twice.")
 
-def stub_content(p, site, stems=None):
+def stub_content(p, site, stems=None, keep=None):
     """Everything a player page says, without markup. The page is rendered from this, and its hash drives sitemap <lastmod>."""
     sc=p["score"]; scs=str(int(sc)) if sc==int(sc) else str(round(sc,2))
     # top contributors with their headline accolades
@@ -336,7 +341,9 @@ def stub_content(p, site, stems=None):
     return {"name":p["name"],"slug":p["slug"],"score":scs,"rank":p["rank"],"seasons":p["seasons"],
             "rings":p["rings"],"hs":face_fill_file(p.get("hs"),stems),"desc":desc,"url":f'{site}/p/{p["slug"]}.html',
             "og_img":(OG_HS_BASE+p["hs"]) if p.get("hs") else f"{site}/og.png","mates":mates,
-            "contact":[t+a for t,a in CONTACT_LINES]}
+            "contact":[t+a for t,a in CONTACT_LINES],
+            # keep: None (no decision: page as before), False (noindex), or the kept-page text from seo_pages.kept_text
+            **({} if keep is None else {"noindex":True} if keep is False else {"text":keep})}
 
 def content_hash(c):
     return hashlib.sha256(json.dumps(c,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode("utf-8")).hexdigest()[:16]
@@ -349,15 +356,27 @@ def write_stub(c, outdir):
            f'onerror="this.remove()">' if c["hs"] else "")
     rings=(f'<span class="rings" role="img" aria-label="{c["rings"]} NBA {plural(c["rings"],"title","titles")}">'
            f'{"🏆"*c["rings"]}</span>') if c["rings"] else ""
+    t=c.get("text") or {}; ml=t.get("mate_lines",{}); sl=t.get("slugs",{})
     items=""
     for nm,accs in c["mates"]:
         chips="".join(f"<li>{html.escape(a)}</li>" for a in accs)
-        items+=f'<li class="mate"><b>{html.escape(nm)}</b><ul class="accs">{chips}</ul></li>'
+        # kept pages: the name links to its page and a line of facts follows it (text is already HTML-escaped)
+        nmh=(f'<a href="{sl[nm]}.html">{html.escape(nm)}</a>' if nm in sl else html.escape(nm)) if t else html.escape(nm)
+        line=f'<p class="mline">{ml[nm]}</p>' if nm in ml else ""
+        items+=f'<li class="mate"><b>{nmh}</b>{line}<ul class="accs">{chips}</ul></li>'
     mates=f'<ul class="mates">{items}</ul>' if items else '<p class="empty">No award-winning teammates on record.</p>'
+    robots=f"\n{seo_pages.ROBOTS_NOINDEX}" if c.get("noindex") else ""
+    summary=f'<p class="summary">{t["summary"]}</p>\n' if t.get("summary") else ""
+    rl=t.get("rosters") or []
+    seasons=("<h2>Best seasons by teammate value</h2>\n<ul class=\"seasons\">"
+             + "".join(f'<li>{x}' + (f'<p class="mline">{rl[i]}</p>' if i<len(rl) and rl[i] else "") + "</li>"
+                       for i,x in enumerate(t["seasons"])) + "</ul>\n") if t.get("seasons") else ""
+    # closing paragraphs: teammates he helped, seasons without award winners, this season's roster, list neighbors
+    helped="".join(f'<p class="helped">{t[k]}</p>\n' for k in ("honors","helped","quiet","current","neighbors") if t.get(k))
     # <head> tags (title, meta, canonical, OG/Twitter, redirect line) are unchanged from the original stub;
     # the hoopsmatic.com Worker strips the location.replace line, so keep it on its own line.
     doc=f"""<!doctype html><html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{robots}
 <title>{name} Teammates Score — #{c['rank']} all-time | HoopsMatic</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{c['url']}">
@@ -381,10 +400,10 @@ def write_stub(c, outdir):
 <div class="stat"><div class="num">{c['seasons']}</div><div class="lbl">{plural(c['seasons'],"Season","Seasons")}</div></div>
 <div class="stat"><div class="num">{c['rings']}</div><div class="lbl">NBA {plural(c['rings'],"title","titles")}</div></div>
 </div>
-<a class="cta" href="../?p={slug}">Open {name} in Teammates Score &rarr;</a>
-<h2>Most valuable teammates</h2>
+{summary}<a class="cta" href="../?p={slug}">Open {name} in Teammates Score &rarr;</a>
+{seasons}<h2>Most valuable teammates</h2>
 {mates}
-<p class="foot">{FOOT}</p>
+{helped}<p class="foot">{FOOT}</p>
 </main>
 {CONTACT_FOOTER}
 </body></html>"""
@@ -436,6 +455,7 @@ def main():
     ap.add_argument("--ids-dupes", default="data/headshot_ids_dupes.json", help="names several NBA players share -> all their ids")
     ap.add_argument("--no-pages", action="store_true")
     ap.add_argument("--hashes", default="data/page_hashes.json", help="per-page content hashes + lastmod dates (commit this)")
+    ap.add_argument("--keep", default="data/index_keep.json", help="which player pages stay in Google (scripts/make_index_keep.py)")
     ap.add_argument("--date", help="override the build date (YYYY-MM-DD) used for changed pages' <lastmod>")
     ap.add_argument("--from-json", action="store_true",
                     help="skip the CSVs: rebuild p/, sitemap.xml and robots.txt from the existing --out data file")
@@ -468,8 +488,29 @@ def main():
     if not args.no_pages:
         os.makedirs("p",exist_ok=True)
         site=args.site.rstrip("/"); hashes={}
+        # Index or prune (seo_pages): data/index_keep.json, plus awards and this season's rosters for any player.
+        keep_file=None
+        if os.path.exists(args.keep):
+            keep_file={r["url"]:r for r in json.load(open(args.keep,encoding="utf-8"))}
+        r=seo_pages.fetch_current_rosters()
+        roster=seo_pages.match_roster(players,r[1])[0] if r else None
+        decision=seo_pages.decide(players,site,keep_file,roster)
+        slugs={p["name"]:p["slug"] for p in players}; helped=seo_pages.helped_index(players)
+        seo_pages.set_recent(players)
+        ctx={"rosters":seo_pages.rosters_index(players),"scores":{p["name"]:p["score"] for p in players},
+             "by_rank":{p["rank"]:p for p in players},"awards":seo_pages.awards_count(players),
+             "slug_scores":{p["slug"]:p["score"] for p in players},"current":(r[0],r[2]) if r else None}
+        kept_n=sum(1 for k,_ in decision.values() if k)
+        print(f"Index: {kept_n} kept, {len(players)-kept_n} noindex; by reason {dict(Counter(w for k,w in decision.values() if k))}")
         for p in players:
-            c=stub_content(p, site, stems); write_stub(c, "p"); hashes[p["slug"]]=content_hash(c)
+            if decision[p["slug"]][0]:
+                t=seo_pages.kept_text(p,slugs,len(players),helped,ctx=ctx)
+                # names of the teammates shown, for their links (only the ones listed, so the hash stays local)
+                t["slugs"]={nm:slugs[nm] for nm in t["mate_lines"] if nm in slugs}
+                c=stub_content(p, site, stems, t)
+            else:
+                c=stub_content(p, site, stems, False)
+            write_stub(c, "p"); hashes[p["slug"]]=content_hash(c)
         print(f"Wrote {len(players)} pre-rendered pages to p/")
         if not args.from_json: write_default_og("og.png")
         # Home page: its date follows the app file and its data.
@@ -482,7 +523,7 @@ def main():
         sm=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
             f'<url><loc>{site}/</loc><lastmod>{lm["/"]["d"]}</lastmod></url>']
         for p in players:
-            if p["score"]>0: sm.append(f'<url><loc>{site}/p/{p["slug"]}.html</loc><lastmod>{lm[p["slug"]]["d"]}</lastmod></url>')
+            if decision[p["slug"]][0]: sm.append(f'<url><loc>{site}/p/{p["slug"]}.html</loc><lastmod>{lm[p["slug"]]["d"]}</lastmod></url>')
         sm.append("</urlset>")
         open("sitemap.xml","w",encoding="utf-8").write("\n".join(sm))
         open("robots.txt","w").write(f"User-agent: *\nAllow: /\nSitemap: {site}/sitemap.xml\n")
