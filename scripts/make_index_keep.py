@@ -4,7 +4,7 @@
 A page is kept if ANY of:
   (a) 1+ visit to /teammates/p/<slug>.html on any day of hoopsmatic-seo-audit's data/traffic/daily.json
   (b) the player's own career has an award in seo_pages.KEEP_AWARDS (All-Time Database awards, via data/teammates.json)
-  (c) the player is on an NBA roster this season (ESPN public roster feed)
+  (c) the player is on an NBA roster this season (NBA.com player index, cdn.nba.com)
 Run from the repo root:
   python scripts/make_index_keep.py --daily ../hoopsmatic-seo-audit/data/traffic/daily.json
 """

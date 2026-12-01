@@ -5,11 +5,11 @@ KEEP RULE (decided once in data/index_keep.json by scripts/make_index_keep.py; f
   (b) the player won one of KEEP_AWARDS in his own career. Source: the HoopsMatic All-Time Database awards
       file, carried in data/teammates.json (a player's own awards are the "a" list wherever he appears as a
       teammate; every roster has other players, so every award season shows up)
-  (c) the player is on an NBA roster this season (ESPN's public team roster feed, 30 teams)
+  (c) the player is on an NBA roster this season (NBA.com's player index on cdn.nba.com, no key)
 A page is kept if index_keep.json says so OR (b) OR (c) holds at build time. Pruned pages get
 <meta name="robots" content="noindex, follow"> and leave the sitemap; they keep working and keep their links.
 """
-import hashlib, html, json, re, unicodedata, urllib.request
+import datetime, hashlib, html, json, re, unicodedata, urllib.request
 from collections import defaultdict
 
 KEEP_AWARDS = {"All-Star", "All-NBA First Team", "All-NBA Second Team", "All-NBA Third Team",
@@ -101,50 +101,67 @@ def own_awards(players):
                 out[m["n"]].update(m["a"])
     return out
 
-ESPN_ROSTER = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/{}/roster"
-
+# NBA.com's current player index (same feed and headers as garbage-time's update_teams.py): every player
+# on an NBA roster right now, with team, position, height and draft year. No key.
+NBA_PLAYER_INDEX = "https://cdn.nba.com/static/json/staticData/playerIndex.json"
+NBA_HEADERS = {"Referer": "https://www.nba.com/", "Origin": "https://www.nba.com", "Accept": "application/json"}
 ROSTER_CACHE = "data/current_rosters.json"
-# ESPN team names -> our franchise code
-ESPN_TEAM = {name: abbr for abbr, (_, eras) in FRANCHISES.items() for _, name in eras[-1:]}
-ESPN_TEAM["LA Clippers"] = "LAC"
+POSITIONS = {"G": "guard", "F": "forward", "C": "center", "G-F": "guard-forward", "F-G": "forward-guard",
+             "F-C": "forward-center", "C-F": "center-forward"}
 
-def _bio(a):
-    """Stable facts from ESPN's roster entry (no age or experience, which change by themselves)."""
-    place = a.get("birthPlace") or {}
-    where = ", ".join(x for x in (place.get("city"), place.get("state") or place.get("country")) if x)
-    dob = (a.get("dateOfBirth") or "")[:4]
-    return {"name": a.get("fullName", ""), "pos": ((a.get("position") or {}).get("displayName") or "").lower(),
-            "ht": (a.get("displayHeight") or "").replace("' ", "-").replace('"', ""),
-            "wt": (a.get("displayWeight") or "").replace(" lbs", ""),
-            "born": dob if dob.isdigit() else "", "place": where,
-            "college": (a.get("college") or {}).get("name", "")}
+def season_label(day):
+    """'2026-27' for any date from August 2026 to July 2027."""
+    y = day.year if day.month >= 8 else day.year - 1
+    return "%d-%02d" % (y, (y + 1) % 100)
+
+def _nba_json(url):
+    """cdn.nba.com answers browsers only; garbage-time reads it with curl_cffi, so do the same when installed."""
+    try:
+        from curl_cffi import requests as creq
+        r = creq.get(url, headers=NBA_HEADERS, impersonate="chrome", timeout=60)
+        if r.status_code != 200: raise RuntimeError(f"HTTP {r.status_code}")
+        return r.json()
+    except ImportError:
+        req = urllib.request.Request(url, headers={**NBA_HEADERS, "User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=60) as r: return json.loads(r.read())
+
+def _bio(r):
+    """Stable facts from NBA.com's player index row: name, position, height, draft year (empty when missing)."""
+    dy = r.get("DRAFT_YEAR")
+    return {"id": str(r.get("PERSON_ID", "")), "name": f'{r.get("PLAYER_FIRST_NAME") or ""} {r.get("PLAYER_LAST_NAME") or ""}'.strip(),
+            "pos": POSITIONS.get(r.get("POSITION") or "", ""), "ht": r.get("HEIGHT") or "",
+            "draft": str(dy) if dy and str(dy).isdigit() else ""}
 
 def bio_text(b):
-    if not b: return ""
-    size = ", ".join(x for x in ((b["ht"] or ""), (b["wt"] + "-pound") if b["wt"] else "") if x)
-    s = f'{html.escape(b["name"])} is a {html.escape(size + " " if size else "")}{html.escape(b["pos"] or "player")}'
-    if b["born"]: s += f' born in {b["born"]}' + (f' in {html.escape(b["place"])}' if b["place"] else "")
-    s += "."
-    if b["college"]: s += f' He played college basketball at {html.escape(b["college"])}.'
-    return s
+    """'X is a 6-5 guard. He was drafted in 2019.' Only the parts NBA.com's index gave; '' if none."""
+    if not b or not (b.get("pos") or b.get("ht")): s = ""
+    else:
+        what = " ".join(x for x in (b.get("ht"), b.get("pos") or "player") if x)
+        s = f'{html.escape(b["name"])} is a {html.escape(what)}.'
+    if b and b.get("draft"): s += f' He was drafted in {b["draft"]}.'
+    return s.strip()
 
 def fetch_current_rosters(cache=ROSTER_CACHE):
-    """(season label, [player names], {team code: [names]}) for this season from ESPN's public roster feed.
-    A successful fetch is saved to data/current_rosters.json (commit it); if ESPN can't be reached, that file is used."""
-    teams = {}; label = None
+    """(season label, [player names], {team code: [bio dicts]}) for this season from NBA.com's player index.
+    A successful fetch is saved to data/current_rosters.json (commit it); if NBA.com can't be reached, that file is used."""
+    teams = {}; label = season_label(datetime.datetime.now(datetime.timezone.utc).date())
     try:
-        for tid in range(1, 31):
-            with urllib.request.urlopen(ESPN_ROSTER.format(tid), timeout=30) as r:
-                d = json.loads(r.read())
-            label = label or (d.get("season") or {}).get("displayName")
-            code = ESPN_TEAM.get(d["team"]["displayName"], d["team"].get("abbreviation", ""))
-            teams[code] = sorted((_bio(a) for a in d.get("athletes", [])), key=lambda b: b["name"])
+        rs = _nba_json(NBA_PLAYER_INDEX)["resultSets"][0]
+        for row in (dict(zip(rs["headers"], x)) for x in rs["rowSet"]):
+            if row.get("ROSTER_STATUS") and row.get("TEAM_ABBREVIATION"):
+                teams.setdefault(row["TEAM_ABBREVIATION"], []).append(_bio(row))
+        n = sum(len(v) for v in teams.values())
+        if n < 300: raise RuntimeError(f"only {n} players in the index")   # a broken feed must not empty rule (c)
+        teams = {k: sorted(v, key=lambda b: b["name"]) for k, v in sorted(teams.items())}
         with open(cache, "w", encoding="utf-8") as f:
-            json.dump({"season": label, "teams": dict(sorted(teams.items()))}, f, ensure_ascii=False, indent=0)
+            json.dump({"_about": "Players on an NBA roster now, from NBA.com's player index (cdn.nba.com). "
+                                 "Written by seo_pages.fetch_current_rosters; the fallback when NBA.com can't be reached.",
+                       "season": label, "fetched": datetime.datetime.now(datetime.timezone.utc).date().isoformat(),
+                       "teams": teams}, f, ensure_ascii=False, indent=0)
     except Exception as e:
         try:
             c = json.load(open(cache, encoding="utf-8")); label, teams = c["season"], c["teams"]
-            print(f"Current rosters not fetched ({e}); using {cache} ({label})")
+            print(f"Current rosters not fetched ({e}); using {cache} ({label}, fetched {c.get('fetched')})")
         except Exception:
             print(f"Current rosters not fetched ({e}) and no {cache}; rule (c) uses data/index_keep.json only")
             return None
@@ -153,7 +170,7 @@ def fetch_current_rosters(cache=ROSTER_CACHE):
     return label, names, teams
 
 # Roster names spelled differently from the stats data (same player).
-ROSTER_ALIASES = {"Dennis Schroder": "Dennis Schroeder", "Herbert Jones": "Herb Jones", "Nic Claxton": "Nicolas Claxton",
+ROSTER_ALIASES = {"Dennis Schroder": "Dennis Schroeder", "Dennis Schröder": "Dennis Schroeder", "Herbert Jones": "Herb Jones", "Nic Claxton": "Nicolas Claxton",
                   "Santi Aldama": "Santiago Aldama", "Svi Mykhailiuk": "Sviatoslav Mykhailiuk",
                   "Bub Carrington": "Carlton Carrington", "Ronald Holland II": "Ron Holland",
                   "David Jones Garcia": "David Jones"}
@@ -356,7 +373,7 @@ def set_recent(players):
         if p["years"] and p["years"][-1] >= 2015: _RECENT[name_key(p["name"])] = p["slug"]
 
 def current_text(p, current, slugs, scores):
-    """This season's roster (ESPN) for a player on one: team and every rostermate, linked when they have a page."""
+    """This season's roster (NBA.com) for a player on one: team and every rostermate, linked when they have a page."""
     if not current: return ""
     label, teams = current
     for code, names in teams.items():
@@ -365,7 +382,8 @@ def current_text(p, current, slugs, scores):
             others = [b["name"] for b in names if b not in hit]
             lst = ", ".join(_current_link(n, slugs, scores) for n in others)
             yr = int(label[:4]) + 1 if label and label[:4].isdigit() else 9999
-            return (f'{bio_text(hit[0])} {html.escape(p["name"])} is on the {label} {team_link(code, yr)} roster with {lst} '
+            bio = bio_text(hit[0])
+            return (f'{bio + " " if bio else ""}{html.escape(p["name"])} is on the {label} {team_link(code, yr)} roster with {lst} '
                     f'(career Teammates Scores in parentheses).')
     return ""
 
