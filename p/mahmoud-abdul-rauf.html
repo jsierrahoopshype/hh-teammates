@@ -12,7 +12,6 @@
 <meta name="twitter:title" content="Mahmoud Abdul-Rauf — NBA Teammates Score">
 <meta name="twitter:description" content="Mahmoud Abdul-Rauf has a Teammates Score of 15, ranked #2110 of all time. See every accolade won by the teammates Mahmoud Abdul-Rauf shared a roster with.">
 <meta name="twitter:image" content="https://hoopsmatic.com/teammates/og.png">
-<script>location.replace("../?p=mahmoud-abdul-rauf");</script>
 <style>@font-face{font-family:'DM Sans';src:url(/teammates/assets/fonts/dm-sans-latin.woff2) format('woff2'),url(../assets/fonts/dm-sans-latin.woff2) format('woff2');font-weight:100 1000;font-style:normal;font-display:swap}
 @font-face{font-family:'JetBrains Mono';src:url(/teammates/assets/fonts/jetbrains-mono-latin.woff2) format('woff2'),url(../assets/fonts/jetbrains-mono-latin.woff2) format('woff2');font-weight:400 800;font-style:normal;font-display:swap}
 :root{--bg:#f5f5f7;--surface:#fff;--surface-hover:#f0f0f2;--border:#d1d1d6;--text:#1d1d1f;--text-secondary:#6e6e73;--accent:#3b82f6;--accent-dim:rgba(59,130,246,.15)}
@@ -46,9 +45,12 @@ h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--te
 .foot{font-size:.72rem;color:var(--text-secondary);margin-top:1.6rem;font-family:'JetBrains Mono',monospace;line-height:1.7}
 .contact{max-width:760px;margin:0 auto;padding:0 1rem 2rem;text-align:center;font-size:.75rem;color:var(--text-secondary);line-height:1.7}
 .contact a{color:inherit;text-decoration:underline}
-@media(min-width:640px){.container{padding:1.5rem 1.5rem 4rem}h1{font-size:2.1rem}.hs{width:96px;height:96px}.num{font-size:1.4rem}.cta{display:inline-block;padding:.75rem 1.4rem}}</style>
+@media(min-width:640px){.container{padding:1.5rem 1.5rem 4rem}h1{font-size:2.1rem}.hs{width:96px;height:96px}.num{font-size:1.4rem}.cta{display:inline-block;padding:.75rem 1.4rem}}.container.top{padding-bottom:0}.container.rest{padding-top:0}
+#tm-app{max-width:1100px;margin:0 auto}
+#tm-app iframe{display:block;width:100%;height:70vh;border:0;background:transparent}</style>
 </head><body>
-<main class="container">
+<main>
+<div class="container top">
 <header class="phead"><div><h1>Mahmoud Abdul-Rauf</h1></div></header>
 <div class="stats">
 <div class="stat"><div class="num accent">15</div><div class="lbl">Teammates Score</div></div>
@@ -56,6 +58,10 @@ h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--te
 <div class="stat"><div class="num">9</div><div class="lbl">Seasons</div></div>
 <div class="stat"><div class="num">0</div><div class="lbl">NBA titles</div></div>
 </div>
+</div>
+<div id="tm-app"></div>
+<script>(function(){var w=document.getElementById('tm-app'),f=document.createElement('iframe');f.src='../?p='+encodeURIComponent("mahmoud-abdul-rauf")+'&embed=1';f.title='Teammates Score app: '+"Mahmoud Abdul-Rauf";f.setAttribute('scrolling','no');w.appendChild(f);window.addEventListener('message',function(e){var d=e.data;if(e.origin!==location.origin||e.source!==f.contentWindow||!d||typeof d.tmHeight!=='number')return;f.style.height=Math.max(200,Math.ceil(d.tmHeight))+'px';});})();</script>
+<div class="container rest">
 <p class="summary">Mahmoud Abdul-Rauf played with 6 award winners in 9 seasons. <a href="dikembe-mutombo.html">Dikembe Mutombo</a> leads the list with 7.25 points, followed by <a href="mitch-richmond.html">Mitch Richmond</a> with 7.</p>
 <a class="cta" href="../?p=mahmoud-abdul-rauf">Open Mahmoud Abdul-Rauf in Teammates Score &rarr;</a>
 <h2>Best seasons by teammate value</h2>
@@ -67,6 +73,7 @@ h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--te
 <p class="helped">Mahmoud Abdul-Rauf also played 3 seasons without a teammate who won an award that year: 1990-91, 1993-94, 2000-01.</p>
 <p class="helped">Next to Mahmoud Abdul-Rauf on the all-time Teammates Score list: #2107 <a href="kenny-green.html">Kenny Green</a> (15 in 2 seasons), #2108 <a href="dave-hoppen.html">Dave Hoppen</a> (15 in 6 seasons), #2109 <a href="kelvin-upshaw.html">Kelvin Upshaw</a> (15 in 3 seasons), #2111 <a href="jimmy-oliver.html">Jimmy Oliver</a> (15 in 5 seasons), #2112 <a href="julius-nwosu.html">Julius Nwosu</a> (15 in 1 season), #2113 <a href="brandon-williams-1975.html">Brandon Williams (1975)</a> (15 in 3 seasons).</p>
 <p class="foot">Teammates Score adds up the accolades of every teammate a player shared a season with: MVP &amp; Finals MVP 10, All-NBA 1st 4, DPOY 4, All-NBA 2nd 3, 3rd 2, All-Star &amp; All-D 1st 1, down to All-Rookie 2nd 0.125. A teammate's MVP already covers his All-NBA selection that season (and DPOY covers All-Defensive), so those aren't counted twice.</p>
+</div>
 </main>
 <footer class="contact"><p>Anything wrong? Email us at <a href="mailto:hoopsmatic@hoopsmatic.com">hoopsmatic@hoopsmatic.com</a></p><p>For any other inquiry, contact us at <a href="mailto:ads@hoopsmatic.com">ads@hoopsmatic.com</a></p></footer>
 </body></html>

@@ -12,7 +12,6 @@
 <meta name="twitter:title" content="Shawn Kemp — NBA Teammates Score">
 <meta name="twitter:description" content="Shawn Kemp has a Teammates Score of 35.5, ranked #944 of all time. See every accolade won by the teammates Shawn Kemp shared a roster with.">
 <meta name="twitter:image" content="https://jsierrahoopshype.github.io/nba-headshots/players/headshots/face/431-shawn-kemp.png">
-<script>location.replace("../?p=shawn-kemp");</script>
 <style>@font-face{font-family:'DM Sans';src:url(/teammates/assets/fonts/dm-sans-latin.woff2) format('woff2'),url(../assets/fonts/dm-sans-latin.woff2) format('woff2');font-weight:100 1000;font-style:normal;font-display:swap}
 @font-face{font-family:'JetBrains Mono';src:url(/teammates/assets/fonts/jetbrains-mono-latin.woff2) format('woff2'),url(../assets/fonts/jetbrains-mono-latin.woff2) format('woff2');font-weight:400 800;font-style:normal;font-display:swap}
 :root{--bg:#f5f5f7;--surface:#fff;--surface-hover:#f0f0f2;--border:#d1d1d6;--text:#1d1d1f;--text-secondary:#6e6e73;--accent:#3b82f6;--accent-dim:rgba(59,130,246,.15)}
@@ -46,9 +45,12 @@ h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--te
 .foot{font-size:.72rem;color:var(--text-secondary);margin-top:1.6rem;font-family:'JetBrains Mono',monospace;line-height:1.7}
 .contact{max-width:760px;margin:0 auto;padding:0 1rem 2rem;text-align:center;font-size:.75rem;color:var(--text-secondary);line-height:1.7}
 .contact a{color:inherit;text-decoration:underline}
-@media(min-width:640px){.container{padding:1.5rem 1.5rem 4rem}h1{font-size:2.1rem}.hs{width:96px;height:96px}.num{font-size:1.4rem}.cta{display:inline-block;padding:.75rem 1.4rem}}</style>
+@media(min-width:640px){.container{padding:1.5rem 1.5rem 4rem}h1{font-size:2.1rem}.hs{width:96px;height:96px}.num{font-size:1.4rem}.cta{display:inline-block;padding:.75rem 1.4rem}}.container.top{padding-bottom:0}.container.rest{padding-top:0}
+#tm-app{max-width:1100px;margin:0 auto}
+#tm-app iframe{display:block;width:100%;height:70vh;border:0;background:transparent}</style>
 </head><body>
-<main class="container">
+<main>
+<div class="container top">
 <header class="phead"><img class="hs" src="https://jsierrahoopshype.github.io/nba-headshots/players/headshots/face-fill/431-shawn-kemp.webp" alt="Shawn Kemp" width="96" height="96" onerror="this.remove()"><div><h1>Shawn Kemp</h1></div></header>
 <div class="stats">
 <div class="stat"><div class="num accent">35.5</div><div class="lbl">Teammates Score</div></div>
@@ -56,6 +58,10 @@ h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--te
 <div class="stat"><div class="num">14</div><div class="lbl">Seasons</div></div>
 <div class="stat"><div class="num">0</div><div class="lbl">NBA titles</div></div>
 </div>
+</div>
+<div id="tm-app"></div>
+<script>(function(){var w=document.getElementById('tm-app'),f=document.createElement('iframe');f.src='../?p='+encodeURIComponent("shawn-kemp")+'&embed=1';f.title='Teammates Score app: '+"Shawn Kemp";f.setAttribute('scrolling','no');w.appendChild(f);window.addEventListener('message',function(e){var d=e.data;if(e.origin!==location.origin||e.source!==f.contentWindow||!d||typeof d.tmHeight!=='number')return;f.style.height=Math.max(200,Math.ceil(d.tmHeight))+'px';});})();</script>
+<div class="container rest">
 <p class="summary">Shawn Kemp played with 13 award winners in 14 seasons. <a href="gary-payton.html">Gary Payton</a> leads the list with 22.125 points, followed by <a href="tracy-mcgrady.html">Tracy McGrady</a> with 5.</p>
 <a class="cta" href="../?p=shawn-kemp">Open Shawn Kemp in Teammates Score &rarr;</a>
 <h2>Best seasons by teammate value</h2>
@@ -67,6 +73,7 @@ h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--te
 <p class="helped">Shawn Kemp also played 5 seasons without a teammate who won an award that year: 1989-90, 1991-92, 1992-93, 1998-99, 2001-02.</p>
 <p class="helped">Next to Shawn Kemp on the all-time Teammates Score list: #941 <a href="marvin-williams.html">Marvin Williams</a> (35.625 in 15 seasons), #942 <a href="nate-robinson.html">Nate Robinson</a> (35.625 in 11 seasons), #943 <a href="john-warren.html">John Warren</a> (35.5 in 5 seasons), #945 <a href="brooks-thompson.html">Brooks Thompson</a> (35.5 in 4 seasons), #946 <a href="luol-deng.html">Luol Deng</a> (35.5 in 15 seasons), #947 <a href="johnny-moore.html">Johnny Moore</a> (35.375 in 9 seasons).</p>
 <p class="foot">Teammates Score adds up the accolades of every teammate a player shared a season with: MVP &amp; Finals MVP 10, All-NBA 1st 4, DPOY 4, All-NBA 2nd 3, 3rd 2, All-Star &amp; All-D 1st 1, down to All-Rookie 2nd 0.125. A teammate's MVP already covers his All-NBA selection that season (and DPOY covers All-Defensive), so those aren't counted twice.</p>
+</div>
 </main>
 <footer class="contact"><p>Anything wrong? Email us at <a href="mailto:hoopsmatic@hoopsmatic.com">hoopsmatic@hoopsmatic.com</a></p><p>For any other inquiry, contact us at <a href="mailto:ads@hoopsmatic.com">ads@hoopsmatic.com</a></p></footer>
 </body></html>
