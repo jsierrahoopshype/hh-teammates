@@ -232,7 +232,19 @@ table.lb td.pl{text-align:left;font-family:'DM Sans',sans-serif;background:#fff;
   .crow{grid-template-columns:8rem 1fr 3rem}
   .crow .accs{display:none}
 }
+/* Embedded in a p/<slug>.html player page (iframe, ?embed=1): that page shows the name, photo and
+   score above the app, so the app drops its own name line and stat line, the site nav and footers. */
+html.embed body{min-height:0;background:transparent}
+html.embed body>*:not(#container):not(#cardModal){display:none!important}
+html.embed .container{padding-top:.5rem;padding-bottom:1rem}
+html.embed .phead h1,html.embed .phead .statline,html.embed .foot,html.embed footer.contact{display:none}
+html.embed .phead{border-bottom:0;padding-bottom:0;margin-bottom:.6rem}
 </style>
+<script>
+/* ?embed=1 inside a frame on the same site: links leave the frame (base target _top). */
+const EMBED=/[?&]embed=1(&|$)/.test(location.search)&&window.parent!==window;
+if(EMBED){document.documentElement.classList.add('embed');const b=document.createElement('base');b.target='_top';document.head.appendChild(b);}
+</script>
 </head>
 <body>
 <div class="container" id="container">
@@ -335,7 +347,10 @@ function eraStats(p){
 
 /* SEO + routing */
 function setMeta(title,desc,canon){document.title=title;const m=document.getElementById('metaDesc');if(m&&desc)m.content=desc;const c=document.getElementById('canon');if(c&&canon)c.href=canon;}
-function navTo(qs){history.pushState({},'',qs);route();window.scrollTo({top:0});}
+function navTo(qs){
+  if(EMBED){const q=new URLSearchParams(String(qs).split('?')[1]||''),pl=q.get('p');
+    window.top.location.href=pl?new URL('p/'+encodeURIComponent(pl)+'.html',location.href).href:new URL(qs,location.href).href;return;}
+  history.pushState({},'',qs);route();window.scrollTo({top:0});}
 window.addEventListener('popstate',route);
 function route(){
   if(!DB)return;
@@ -578,7 +593,7 @@ function waitImgs(node){const imgs=[...node.querySelectorAll('img')];return Prom
 function fitCard(){
   const host=document.getElementById('cardHost'),el=host.firstElementChild;if(!el)return;
   const w=el.offsetWidth||1080,h=el.offsetHeight||1350;
-  const maxW=Math.min(window.innerWidth-32,520),maxH=window.innerHeight-140;
+  const m=document.getElementById('cardModal'),maxW=Math.min(window.innerWidth-32,520),maxH=(EMBED&&m.style.height?parseFloat(m.style.height):viewH())-140;
   const sc=Math.min(maxW/w,maxH/h,1);
   el.style.transformOrigin='top left';el.style.transform=`scale(${sc})`;
   const sd=document.getElementById('cardScale');sd.style.width=(w*sc)+'px';sd.style.height=(h*sc)+'px';
@@ -627,7 +642,13 @@ function openHthCard(sa,sb){
     </div>`;
   showCard();
 }
-function showCard(){document.getElementById('cardModal').classList.add('open');requestAnimationFrame(fitCard);}
+function viewH(){if(EMBED){try{return window.parent.innerHeight;}catch(e){}}return window.innerHeight;}
+function showCard(){const m=document.getElementById('cardModal');
+  if(EMBED){try{const r=window.frameElement.getBoundingClientRect(),vh=viewH();
+    /* the part of this frame the visitor can see right now */
+    const top=Math.max(0,-r.top),h=Math.min(vh,r.bottom)-Math.max(0,r.top);
+    m.style.position='absolute';m.style.bottom='auto';m.style.top=top+'px';m.style.height=Math.max(200,h)+'px';}catch(e){}}
+  m.classList.add('open');requestAnimationFrame(fitCard);}
 function closeCard(){document.getElementById('cardModal').classList.remove('open');}
 window.addEventListener('resize',()=>{if(document.getElementById('cardModal').classList.contains('open'))fitCard();});
 async function downloadCard(){
@@ -639,6 +660,9 @@ async function downloadCard(){
   const a=document.createElement('a');a.download=cardName+'.png';a.href=canvas.toDataURL('image/png');a.click();
 }
 
+if(EMBED){const post=()=>{const c=document.getElementById('container');
+    window.parent.postMessage({tmHeight:Math.ceil(c.getBoundingClientRect().bottom+window.scrollY)},location.origin);};
+  new ResizeObserver(post).observe(document.getElementById('container'));window.addEventListener('load',post);}
 boot();
 </script>
 </body>

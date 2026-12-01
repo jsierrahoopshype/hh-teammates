@@ -65,3 +65,19 @@ class Pages(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class PlayerPagesStay(unittest.TestCase):
+    """Player pages never send visitors away: no redirect, and the app is added in a frame on the same URL."""
+    def test_no_redirect_and_app_frame(self):
+        bad = []
+        for p in PAGES[2:]:
+            s = read(p); slug = os.path.basename(p)[:-5]
+            if re.search(r"location\.(replace|assign|href\s*=)|http-equiv=[\"']?refresh", s, re.I) \
+               or '<div id="tm-app"></div>' not in s or f"encodeURIComponent(\"{slug}\")+'&embed=1'" not in s:
+                bad.append(slug)
+        self.assertEqual(bad, [])
+
+    def test_hub_embed_mode(self):
+        s = read(PAGES[0])
+        self.assertIn("const EMBED=", s)
+        self.assertIn("window.parent.postMessage({tmHeight:", s)

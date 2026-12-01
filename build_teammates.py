@@ -325,6 +325,23 @@ FOOT = ("Teammates Score adds up the accolades of every teammate a player shared
         "All-NBA 1st 4, DPOY 4, All-NBA 2nd 3, 3rd 2, All-Star &amp; All-D 1st 1, down to All-Rookie 2nd 0.125. "
         "A teammate's MVP already covers his All-NBA selection that season (and DPOY covers All-Defensive), so those aren't counted twice.")
 
+# The interactive app on a player page: a frame of the app's own player view (index.html, ?embed=1), as wide
+# as the app's player view (1100px), sized to its content by the height index.html posts to this page.
+APP_CSS = """.container.top{padding-bottom:0}.container.rest{padding-top:0}
+#tm-app{max-width:1100px;margin:0 auto}
+#tm-app iframe{display:block;width:100%;height:70vh;border:0;background:transparent}"""
+
+def app_script(slug, name):
+    """Inline script that adds the app frame for this player and follows its height. Values are JSON-encoded
+    and '<' escaped, so they can't close the script tag."""
+    js = lambda v: json.dumps(v, ensure_ascii=False).replace("<", "\\u003c")
+    return ("(function(){var w=document.getElementById('tm-app'),f=document.createElement('iframe');"
+            f"f.src='../?p='+encodeURIComponent({js(slug)})+'&embed=1';f.title='Teammates Score app: '+{js(name)};"
+            "f.setAttribute('scrolling','no');w.appendChild(f);"
+            "window.addEventListener('message',function(e){var d=e.data;"
+            "if(e.origin!==location.origin||e.source!==f.contentWindow||!d||typeof d.tmHeight!=='number')return;"
+            "f.style.height=Math.max(200,Math.ceil(d.tmHeight))+'px';});})();")
+
 def stub_content(p, site, stems=None, keep=None):
     """Everything a player page says, without markup. The page is rendered from this, and its hash drives sitemap <lastmod>."""
     sc=p["score"]; scs=str(int(sc)) if sc==int(sc) else str(round(sc,2))
@@ -373,8 +390,9 @@ def write_stub(c, outdir):
                        for i,x in enumerate(t["seasons"])) + "</ul>\n") if t.get("seasons") else ""
     # closing paragraphs: teammates he helped, seasons without award winners, this season's roster, list neighbors
     helped="".join(f'<p class="helped">{t[k]}</p>\n' for k in ("honors","helped","quiet","current","neighbors") if t.get(k))
-    # <head> tags (title, meta, canonical, OG/Twitter, redirect line) are unchanged from the original stub;
-    # the hoopsmatic.com Worker strips the location.replace line, so keep it on its own line.
+    # No redirect: people and crawlers stay on this URL. Below the name and stats, a script adds the
+    # interactive app (../?p=<slug>&embed=1) in a same-site frame that grows to the app's height
+    # (index.html posts it); the written-in text follows. Without JavaScript the page is the text alone.
     doc=f"""<!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{robots}
 <title>{name} Teammates Score — #{c['rank']} all-time | HoopsMatic</title>
@@ -389,10 +407,10 @@ def write_stub(c, outdir):
 <meta name="twitter:title" content="{name} — NBA Teammates Score">
 <meta name="twitter:description" content="{desc}">
 <meta name="twitter:image" content="{c['og_img']}">
-<script>location.replace("../?p={slug}");</script>
-<style>{font_faces("../")}{STUB_CSS}</style>
+<style>{font_faces("../")}{STUB_CSS}{APP_CSS}</style>
 </head><body>
-<main class="container">
+<main>
+<div class="container top">
 <header class="phead">{photo}<div><h1>{name}</h1>{rings}</div></header>
 <div class="stats">
 <div class="stat"><div class="num accent">{c['score']}</div><div class="lbl">Teammates Score</div></div>
@@ -400,10 +418,15 @@ def write_stub(c, outdir):
 <div class="stat"><div class="num">{c['seasons']}</div><div class="lbl">{plural(c['seasons'],"Season","Seasons")}</div></div>
 <div class="stat"><div class="num">{c['rings']}</div><div class="lbl">NBA {plural(c['rings'],"title","titles")}</div></div>
 </div>
+</div>
+<div id="tm-app"></div>
+<script>{app_script(slug, c["name"])}</script>
+<div class="container rest">
 {summary}<a class="cta" href="../?p={slug}">Open {name} in Teammates Score &rarr;</a>
 {seasons}<h2>Most valuable teammates</h2>
 {mates}
 {helped}<p class="foot">{FOOT}</p>
+</div>
 </main>
 {CONTACT_FOOTER}
 </body></html>"""
