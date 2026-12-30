@@ -36,11 +36,11 @@ AWARD_LABEL = {
     "All-Defensive First Team":"All-Defensive 1st Team","All-Defensive Second Team":"All-Defensive 2nd Team",
     "All-Rookie First Team":"All-Rookie 1st Team","All-Rookie Second Team":"All-Rookie 2nd Team",
 }
-# Page headshot: nba-headshots' face-fill files, the one HoopsMatic headshot (face fills the circle).
+# Page headshot: nba-headshots' face-fill-320 files (shown at 72px), the one HoopsMatic headshot (face fills the circle).
 # The data's "hs" is the player's file stem ("<nba_id>-<slug>") plus ".png", set by attach_headshots()
-# only when the player's NBA id is certain; face-fill uses the same stems as .webp.
+# only when the player's NBA id is certain; face-fill-320 uses the same stems as .webp.
 # og:image keeps the PNG in face/: social previews need an opaque image.
-HS_BASE = "https://jsierrahoopshype.github.io/nba-headshots/players/headshots/face-fill/"
+HS_BASE = "https://jsierrahoopshype.github.io/nba-headshots/players/headshots/face-fill-320/"
 OG_HS_BASE = "https://jsierrahoopshype.github.io/nba-headshots/players/headshots/face/"
 FACE_FILL_LIST = "https://raw.githubusercontent.com/jsierrahoopshype/nba-headshots/main/players/headshots/face-fill/.hashes.json"
 PLAYERS_ALL = "https://raw.githubusercontent.com/jsierrahoopshype/nba-headshots/main/players/metadata/players_all.json"
@@ -278,7 +278,7 @@ body{font-family:'DM Sans',-apple-system,BlinkMacSystemFont,sans-serif;backgroun
 a{color:var(--accent);text-decoration:none}
 .container{max-width:760px;margin:0 auto;padding:1rem 1rem 3rem}
 .phead{display:flex;align-items:center;gap:.9rem;margin-bottom:1rem}
-.hs{flex:none;width:72px;height:72px;border-radius:50%;overflow:hidden;object-fit:cover;background:#e8e8ed}
+.hs{flex:none;width:72px;height:72px;border-radius:50%;overflow:hidden;object-fit:cover;background:#f0f0f2}
 .hs.imgfail{display:none}
 .phead div{min-width:0}
 h1{font-size:1.65rem;font-weight:800;letter-spacing:-.03em;line-height:1.1}
