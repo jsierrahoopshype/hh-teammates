@@ -75,17 +75,20 @@ table.lb td.pl{text-align:left;font-family:'DM Sans',sans-serif;background:#fff;
 .rings{margin-left:.4rem;font-size:.8rem;letter-spacing:-.12em;white-space:nowrap}
 
 .cards{display:none}
-.card{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:.8rem .9rem;margin-bottom:.6rem;cursor:pointer}
-.card:hover{border-color:var(--accent)}
-.card-rank{position:absolute;top:.7rem;right:.9rem;font-family:'JetBrains Mono',monospace;font-size:.66rem;color:var(--text-secondary)}
-.card .nm{font-weight:600;font-size:.96rem}
-.card .score-big{font-family:'JetBrains Mono',monospace;font-size:1.4rem;font-weight:700;margin-top:.2rem}
-.card .score-big .u{font-size:.6rem;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.06em;font-weight:600;margin-left:.3rem}
-.card .tmlabel{margin-top:.5rem;font-size:.58rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
-.card .mini{margin-top:.25rem;display:flex;gap:.4rem;flex-wrap:wrap;font-family:'JetBrains Mono',monospace;font-size:.74rem}
-.card .mini span{padding:.12rem .45rem;border-radius:5px;font-weight:700}
-.card .mini b{font-size:.56rem;text-transform:uppercase;letter-spacing:.04em;font-weight:700;margin-right:.25rem;opacity:.8}
-.card .seas{margin-top:.35rem;font-family:'JetBrains Mono',monospace;font-size:.66rem;color:var(--text-secondary)}
+.card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:.5rem;row-gap:.25rem;align-items:baseline;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:.55rem .75rem;margin-bottom:.4rem;color:var(--text);cursor:pointer}
+.card:hover{border-color:var(--accent);text-decoration:none}
+.card-rank,.card .seas,.card .u{font-size:14px;color:var(--text-secondary)}
+.card-rank{font-variant-numeric:tabular-nums}
+.card .nm{font-weight:600;font-size:16px;line-height:1.3}
+.card .score-big{font-family:'JetBrains Mono',monospace;font-size:18px;font-weight:700;white-space:nowrap}
+.card .u{margin-left:.25rem;font-weight:500}
+.card .mini{grid-column:1/-1;display:flex;gap:.3rem;flex-wrap:wrap;font-size:14px;line-height:1.4}
+.card .mini span{padding:.05rem .4rem;border-radius:5px;font-weight:700}
+.card .mini b{font-weight:500;margin-right:.25rem}
+.card .mini .seas{padding:.05rem .1rem;font-weight:400}
+[hidden]{display:none!important}
+.more-rows{display:block;width:100%;max-width:28rem;min-height:44px;margin:1rem auto;padding:.6rem 1rem;font:600 15px 'DM Sans',sans-serif;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:10px;cursor:pointer}
+.more-rows:hover{background:var(--accent-dim)}
 
 .back{font-size:.78rem;font-family:'JetBrains Mono',monospace;color:var(--text-secondary);display:inline-block;margin-bottom:1rem;cursor:pointer}
 .back:hover{color:var(--accent);text-decoration:none}
@@ -226,6 +229,18 @@ table.lb td.pl{text-align:left;font-family:'DM Sans',sans-serif;background:#fff;
   .filter-row{grid-template-columns:1fr 1fr;gap:.45rem}
   .filter-group.search{grid-column:1/-1}
   .table-wrap{display:none}.cards{display:block}
+  .container{padding:1rem 1rem 3rem}
+  .tabs a,.toggle button,.summary,.filter-group label,.btn,.foot{font-size:14px}
+  .filter-group label{text-transform:none;letter-spacing:0}
+  .toggle button{padding:.5rem .3rem;font-family:'DM Sans',sans-serif;flex:1;min-height:44px}
+  .tabs a{display:inline-flex;align-items:center;min-height:44px}
+  .filters{position:static;padding:.2rem 0 .7rem}
+  .filter-row{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+  #minWrap[style*=hidden]{display:none}
+  .filter-row>.filter-group:last-child{grid-column:1/-1}.filter-row>.filter-group:last-child label{display:none}
+  #minWrap:not([style*=hidden])~.filter-group:last-child{grid-column:auto;align-self:end}
+  .btn{min-height:44px}
+  .subtitle{margin-bottom:.6rem}
   input[type=text],select{font-size:16px}
   .hth-grid{grid-template-columns:1fr}
   .statline{gap:1.1rem}
@@ -350,18 +365,36 @@ function setMeta(title,desc,canon){document.title=title;const m=document.getElem
 function navTo(qs){
   if(EMBED){const q=new URLSearchParams(String(qs).split('?')[1]||''),pl=q.get('p');
     window.top.location.href=pl?new URL('p/'+encodeURIComponent(pl)+'.html',location.href).href:new URL(qs,location.href).href;return;}
-  history.pushState({},'',qs);route();window.scrollTo({top:0});}
+  lbSave();history.pushState({},'',qs);route();window.scrollTo({top:0});}
 window.addEventListener('popstate',route);
 function route(){
   if(!DB)return;
   const q=new URLSearchParams(location.search);
   if(q.get('p'))return renderPlayer(q.get('p'));
   if(q.has('vs'))return renderHTH(q.get('vs')||'');
-  renderLeaderboard();
+  const s=lbRestore();renderLeaderboard();
+  if(s)requestAnimationFrame(()=>window.scrollTo(0,s.y));
 }
 
 /* ---------------- LEADERBOARD ---------------- */
 let lbMode='career',lbSort={key:'score',dir:-1},perSeasonMin=5;
+/* The list draws every player; past the first ROWS_STEP they wait hidden behind "Show 50 more".
+   How far it is open (with the filters and the scroll) is kept in the browser's own history entry,
+   so Back returns to the same place with the same rows open. Nothing is stored on the device. */
+const ROWS_STEP=50;let lbShown=ROWS_STEP;
+function lbSave(){if(EMBED||!document.getElementById('moreRows'))return;
+  history.replaceState(Object.assign({},history.state,{lb:{n:lbShown,mode:lbMode,key:lbSort.key,dir:lbSort.dir,min:perSeasonMin,era,y:Math.round(scrollY)}}),'');}
+function lbRestore(){const s=history.state&&history.state.lb;if(!s){lbShown=ROWS_STEP;return null;}
+  lbShown=s.n;lbMode=s.mode;lbSort={key:s.key,dir:s.dir};perSeasonMin=s.min;era=s.era;return s;}
+function cutRows(){
+  const rows=document.getElementById('body').children,cards=document.getElementById('cards').children,n=rows.length;
+  for(let i=0;i<n;i++)rows[i].hidden=cards[i].hidden=i>=lbShown;
+  const b=document.getElementById('moreRows');b.hidden=n<=lbShown;
+  b.textContent=`Show ${Math.min(ROWS_STEP,n-lbShown)} more of ${n.toLocaleString()}`;}
+function showMore(){const from=lbShown;lbShown+=ROWS_STEP;cutRows();lbSave();
+  const a=[document.getElementById('cards').children[from],document.getElementById('body').children[from].querySelector('a')].find(e=>e&&e.offsetParent);
+  if(a)a.focus({preventScroll:true});}
+window.addEventListener('pagehide',lbSave);
 const COLS=[
   {key:'rank',label:'#',cls:'rank',sortable:false},
   {key:'name',label:'Player',cls:'left pl',sortable:true},
@@ -411,15 +444,16 @@ function renderLeaderboard(){
       <tr class="cols" id="head"></tr>
     </thead><tbody id="body"></tbody></table></div>
     <div class="cards" id="cards"></div>
+    <button type="button" class="more-rows" id="moreRows" onclick="showMore()" hidden></button>
     ${pageSearch('lbSearchB','bottom')}`;
   wireSearch('q','ac',name=>navTo('?p='+slugOf(name)));
   wirePageSearch('lbSearchB');
   fillLB();
 }
-function setMode(m){lbMode=m;if(lbSort.key==='score')lbSort.dir=-1;renderLeaderboard();}
-function setMin(n){perSeasonMin=n;renderLeaderboard();}
-function setEra(e){era=e;renderLeaderboard();}
-function resetLB(){lbSort={key:'score',dir:-1};lbMode='career';perSeasonMin=5;era='all';renderLeaderboard();}
+function setMode(m){lbShown=ROWS_STEP;lbMode=m;if(lbSort.key==='score')lbSort.dir=-1;renderLeaderboard();}
+function setMin(n){lbShown=ROWS_STEP;perSeasonMin=n;renderLeaderboard();}
+function setEra(e){lbShown=ROWS_STEP;era=e;renderLeaderboard();}
+function resetLB(){lbShown=ROWS_STEP;lbSort={key:'score',dir:-1};lbMode='career';perSeasonMin=5;era='all';renderLeaderboard();}
 function sortBy(k){if(lbSort.key===k)lbSort.dir*=-1;else lbSort={key:k,dir:k==='name'?1:-1};fillLB();}
 function fillLB(){
   const list=lbList(),maxes={};
@@ -433,12 +467,12 @@ function fillLB(){
     <td class="rank">${i+1}</td>
     <td class="pl"><span class="nm"><a href="?p=${p.slug}" onclick="event.preventDefault()">${esc(p.name)}</a></span>${trophies(p.rings)}</td>
     <td>${p.seasons}</td>${cell(p,'mvp')}${cell(p,'allnba')}${cell(p,'allstar')}${cell(p,'score')}</tr>`).join('');
-  document.getElementById('cards').innerHTML=list.map((p,i)=>`<div class="card" onclick="navTo('?p=${p.slug}')">
-    <div class="card-rank">#${i+1}</div><div class="nm">${esc(p.name)} ${trophies(p.rings)}</div>
-    <div class="score-big">${fmt(metric(p))}<span class="u">${lbMode==='career'?'pts':'pts/season'}</span></div>
-    <div class="tmlabel">Accolades won by teammates</div>
-    <div class="mini"><span style="${heatStyle(p.mvp,maxes.mvp)}"><b>MVP</b>${p.mvp}</span><span style="${heatStyle(p.allnba,maxes.allnba)}"><b>All-NBA</b>${p.allnba}</span><span style="${heatStyle(p.allstar,maxes.allstar)}"><b>All-Star</b>${p.allstar}</span></div>
-    <div class="seas">${p.seasons} seasons${p.rings?` · ${p.rings} rings`:''}</div></div>`).join('');
+  document.getElementById('cards').innerHTML=list.map((p,i)=>`<a class="card" href="?p=${p.slug}" onclick="event.preventDefault();navTo('?p=${p.slug}')">
+    <span class="card-rank">#${i+1}</span><span class="nm">${esc(p.name)} ${trophies(p.rings)}</span>
+    <span class="score-big">${fmt(metric(p))}<span class="u">${lbMode==='career'?'pts':'pts/season'}</span></span>
+    <span class="mini"><span style="${heatStyle(p.mvp,maxes.mvp)}"><b>MVP</b>${p.mvp}</span><span style="${heatStyle(p.allnba,maxes.allnba)}"><b>All-NBA</b>${p.allnba}</span><span style="${heatStyle(p.allstar,maxes.allstar)}"><b>All-Star</b>${p.allstar}</span>
+    <span class="seas">${p.seasons} seasons${p.rings?` · ${p.rings} rings`:''}</span></span></a>`).join('');
+  cutRows();
   document.getElementById('summary').innerHTML=`<strong>${list.length.toLocaleString()}</strong> players${era!=='all'?` active in the ${era}s`:''}${lbMode==='perSeason'&&perSeasonMin>1?`, ${perSeasonMin}+ seasons`:''}, sorted by ${lbSort.key==='score'?(lbMode==='career'?'career total':'per-season'):lbSort.key}. The shaded columns are accolades won by each player's <strong>teammates</strong> (green high, red low).`;
 }
 
