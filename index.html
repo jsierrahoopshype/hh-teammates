@@ -161,12 +161,11 @@ table.lb td.pl{text-align:left;font-family:'DM Sans',sans-serif;background:#fff;
 .cyl.champ{color:var(--gold,#caa23a);font-weight:700}
 .cyl{font-family:'JetBrains Mono',monospace;font-size:.55rem;color:var(--text-secondary);margin-top:5px;white-space:nowrap}
 @media(max-width:860px){.chart{height:150px;gap:2px}.cyl{font-size:.45rem}.cfill{max-width:18px}}
-/* share modal + cards */
-#cardModal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;z-index:200;align-items:center;justify-content:center;padding:1rem}
-#cardModal.open{display:flex}
-.modalbox{display:flex;flex-direction:column;align-items:center}
+/* share card: opens in the page, under its button */
+#cardPanel{margin:1rem 0 1.25rem;scroll-margin:1rem}
 #cardScale{overflow:hidden}
-.modalbar{display:flex;gap:.5rem;justify-content:center;margin-top:.9rem}
+.cardbar{display:flex;gap:.5rem;margin-top:.75rem}
+.cardbar .btn{min-height:44px}
 .sc{position:relative;background:#0d0f14;color:#f5f5f7;font-family:'DM Sans',sans-serif;overflow:hidden;border-radius:28px}
 .sc *{box-sizing:border-box}
 .sc .topbar{position:absolute;top:0;left:0;right:0;height:18px}
@@ -250,7 +249,7 @@ table.lb td.pl{text-align:left;font-family:'DM Sans',sans-serif;background:#fff;
 /* Embedded in a p/<slug>.html player page (iframe, ?embed=1): that page shows the name, photo and
    score above the app, so the app drops its own name line and stat line, the site nav and footers. */
 html.embed body{min-height:0;background:transparent}
-html.embed body>*:not(#container):not(#cardModal){display:none!important}
+html.embed body>*:not(#container){display:none!important}
 html.embed .container{padding-top:.5rem;padding-bottom:1rem}
 html.embed .phead h1,html.embed .phead .statline,html.embed .foot,html.embed footer.contact{display:none}
 html.embed .phead{border-bottom:0;padding-bottom:0;margin-bottom:.6rem}
@@ -274,16 +273,6 @@ if(EMBED){document.documentElement.classList.add('embed');const b=document.creat
    about-this-tool section at the end of <body>, so the footer is moved below it once the page is parsed. */
 document.addEventListener('DOMContentLoaded',()=>{const f=document.querySelector('footer.contact');if(f)document.body.appendChild(f);});
 </script>
-
-<div id="cardModal" onclick="if(event.target===this)closeCard()">
-  <div class="modalbox">
-    <div id="cardScale"><div id="cardHost"></div></div>
-    <div class="modalbar">
-      <button class="btn primary" onclick="downloadCard()">Download PNG</button>
-      <button class="btn" onclick="closeCard()">Close</button>
-    </div>
-  </div>
-</div>
 
 <script>
 const DATA_URL="data/teammates.json";
@@ -311,7 +300,7 @@ async function boot(){
     const res=await fetch(DATA_URL,{cache:"no-cache"});
     DB=await res.json();SCORES=DB.scores;TEAMS=DB.teams||{};
     DB.players.forEach(p=>{BY_NAME[p.name]=p;BY_SLUG[p.slug]=p;});
-    buildEras();route();
+    buildEras();route();syncCard();
   }catch(e){document.getElementById('view').innerHTML='<div class="loading">Could not load data/teammates.json. Run build_teammates.py and confirm the file is in /data.</div>';}
 }
 
@@ -366,7 +355,7 @@ function navTo(qs){
   if(EMBED){const q=new URLSearchParams(String(qs).split('?')[1]||''),pl=q.get('p');
     window.top.location.href=pl?new URL('p/'+encodeURIComponent(pl)+'.html',location.href).href:new URL(qs,location.href).href;return;}
   lbSave();history.pushState({},'',qs);route();window.scrollTo({top:0});}
-window.addEventListener('popstate',route);
+window.addEventListener('popstate',()=>{if(cardFor&&cardFor===location.search&&cardBtn()){syncCard();return;}route();syncCard();});
 function route(){
   if(!DB)return;
   const q=new URLSearchParams(location.search);
@@ -487,10 +476,10 @@ function renderPlayer(slug){
   const totalAcc=p.detail.reduce((n,s)=>n+s.mates.reduce((m,x)=>m+x.a.length,0),0);
   let html=`${backHtml()}
     ${pageSearch('pSearchT')}
-    <div class="phead"><div>
+    <div class="phead cardrow"><div>
       <h1>${esc(p.name)} ${trophies(p.rings)}</h1>
       <div class="team">${p.seasons} seasons · ${seasonTotals(p).length} alongside an award winner${p.rings?` · ${p.rings} NBA ${p.rings>1?'titles':'title'}`:''}</div>
-      <div class="pactions"><button class="btn primary" onclick="openPlayerCard('${p.slug}')">Share card</button>
+      <div class="pactions"><button type="button" class="btn primary" id="cardBtn" aria-expanded="false" onclick="toggleCard('${p.slug}')">Share card</button>
         <div class="compare-inline"><label>Compare with…</label><input type="text" id="cmp" placeholder="type a player" autocomplete="off"><div class="ac" id="cmpac"></div></div></div>
     </div>
     <div class="statline">
@@ -545,11 +534,11 @@ function renderHTH(vs){
     ${tabsHtml('hth')}
     <div class="hdr"><h1>Head to head</h1></div>
     ${pageSearch('hSearchT')}
-    <div class="hth-pick">
+    <div class="hth-pick cardrow">
       <div class="filter-group search"><label>Player A</label><input type="text" id="hA" autocomplete="off" value="${pa?esc(pa.name):''}"><div class="ac" id="acA"></div></div>
       <div class="filter-group search"><label>Player B</label><input type="text" id="hB" autocomplete="off" value="${pb?esc(pb.name):''}"><div class="ac" id="acB"></div></div>
       <button class="btn primary" onclick="hthGo()">Compare</button>
-      ${pa&&pb?`<button class="btn" onclick="openHthCard('${pa.slug}','${pb.slug}')">Share card</button>`:''}
+      ${pa&&pb?`<button type="button" class="btn" id="cardBtn" aria-expanded="false" onclick="toggleCard('${pa.slug}','${pb.slug}')">Share card</button>`:''}
     </div>
     <div id="hthResult"></div>
     ${pageSearch('hSearchB','bottom')}`;
@@ -625,10 +614,9 @@ function initialsOf(n){const w=String(n||'').replace(/[.,]/g,'').split(/\s+/).fi
 function photoTag(p,cls){const u=headshotURL(p),ini=`<div class="${cls} ini"${u?' hidden':''}>${esc(initialsOf(p&&p.name))}</div>`;return (u?`<img class="${cls}" crossorigin="anonymous" src="${u}" onerror="this.classList.add('imgfail');this.nextElementSibling.hidden=false">`:'')+ini;}
 function waitImgs(node){const imgs=[...node.querySelectorAll('img')];return Promise.all(imgs.map(im=>im.complete?Promise.resolve():new Promise(r=>{im.onload=im.onerror=r;})));}
 function fitCard(){
-  const host=document.getElementById('cardHost'),el=host.firstElementChild;if(!el)return;
+  const host=document.getElementById('cardHost'),el=host&&host.firstElementChild;if(!el)return;
   const w=el.offsetWidth||1080,h=el.offsetHeight||1350;
-  const m=document.getElementById('cardModal'),maxW=Math.min(window.innerWidth-32,520),maxH=(EMBED&&m.style.height?parseFloat(m.style.height):viewH())-140;
-  const sc=Math.min(maxW/w,maxH/h,1);
+  const sc=Math.min(document.getElementById('cardPanel').clientWidth,520)/w;
   el.style.transformOrigin='top left';el.style.transform=`scale(${sc})`;
   const sd=document.getElementById('cardScale');sd.style.width=(w*sc)+'px';sd.style.height=(h*sc)+'px';
 }
@@ -639,7 +627,7 @@ function openPlayerCard(slug){
   let rows=top.map(m=>`<div class="tm"><div class="tn">${esc(m.n)}</div><div class="ta">${esc(accSummary(m.aw,3))}</div><div class="tp">${fmt(m.p)}</div></div>`).join('');
   if(rest.length){const o=othersAgg(rest);rows+=`<div class="tm others"><div class="tn">${o.n} other teammate${o.n>1?'s':''}</div><div class="ta">${esc(accSummary(o.aw,4))}</div><div class="tp">${fmt(o.p)}</div></div>`;}
   if(!all.length)rows='<div class="ta">No decorated teammates</div>';
-  document.getElementById('cardHost').innerHTML=`
+  showCard([p.slug],`
     <div class="sc player" id="shareCard">
       <div class="topbar" style="background:${tcol}"></div>
       <div class="brand">HOOPS<b>MATIC</b></div>
@@ -649,8 +637,7 @@ function openPlayerCard(slug){
       <div class="tmwrap"><div class="tmh">The talent he played with</div>${rows}</div>
       <div class="scorebox"><div><div class="lbl">Teammates Score</div><div class="big">${fmt(p.score)}</div></div>
         <div class="rk">#${p.rank}<span>all-time</span></div></div>
-    </div>`;
-  showCard();
+    </div>`);
 }
 function marquee(awObj){
   for(const a of AWARD_ORDER) if(awObj[a]){const c=awObj[a];return (c>1?c+'× ':'')+awLabel(a);}
@@ -665,7 +652,7 @@ function openHthCard(sa,sb){
     let rows=top.map(x=>`<div class="er"><div><div class="en">${esc(x.n)}</div><div class="ea">${esc(accSummary(x.aw,3))}</div></div><div class="ep">${fmt(x.p)}</div></div>`).join('');
     if(rest.length){const o=othersAgg(rest);rows+=`<div class="er"><div><div class="en" style="color:#aeb6c6">${o.n} other teammate${o.n>1?'s':''}</div><div class="ea">${esc(accSummary(o.aw,3))}</div></div><div class="ep">${fmt(o.p)}</div></div>`;}
     return `<div class="ecol"><div class="eh">Played alongside</div>${rows||'<div class="er"><div class="ea">No decorated teammates</div></div>'}</div>`;};
-  document.getElementById('cardHost').innerHTML=`
+  showCard([pa.slug,pb.slug],`
     <div class="sc hth" id="shareCard">
       <div class="topbar" style="background:#3b82f6"></div>
       <div class="brand">HOOPS<b>MATIC</b></div>
@@ -673,18 +660,30 @@ function openHthCard(sa,sb){
       <div class="matchup">${side(pa,awin)}<div class="vs">VS</div>${side(pb,!awin)}</div>
       <div class="evid">${ecol(pa)}${ecol(pb)}</div>
       <div class="concl"><div class="big">${esc(wname)} had +${diff} more help</div><div class="sub">Teammates Score · ${esc(sWin.name)} also led per season</div></div>
-    </div>`;
-  showCard();
+    </div>`);
 }
-function viewH(){if(EMBED){try{return window.parent.innerHeight;}catch(e){}}return window.innerHeight;}
-function showCard(){const m=document.getElementById('cardModal');
-  if(EMBED){try{const r=window.frameElement.getBoundingClientRect(),vh=viewH();
-    /* the part of this frame the visitor can see right now */
-    const top=Math.max(0,-r.top),h=Math.min(vh,r.bottom)-Math.max(0,r.top);
-    m.style.position='absolute';m.style.bottom='auto';m.style.top=top+'px';m.style.height=Math.max(200,h)+'px';}catch(e){}}
-  m.classList.add('open');requestAnimationFrame(fitCard);}
-function closeCard(){document.getElementById('cardModal').classList.remove('open');}
-window.addEventListener('resize',()=>{if(document.getElementById('cardModal').classList.contains('open'))fitCard();});
+/* The card opens in the page, under its button, and is one step in the browser's history: Back (or
+   Close) shuts it, Forward opens it again. */
+let cardFor='';
+const cardBtn=()=>document.getElementById('cardBtn');
+function showCard(slugs,html){
+  const btn=cardBtn();if(!btn)return;
+  hideCard();
+  btn.closest('.cardrow').insertAdjacentHTML('afterend',`<section id="cardPanel" aria-label="Share card">
+    <div id="cardScale"><div id="cardHost">${html}</div></div>
+    <div class="cardbar"><button type="button" class="btn primary" onclick="downloadCard()">Download PNG</button><button type="button" class="btn" onclick="closeCard()">Close</button></div>
+  </section>`);
+  cardFor=location.search;btn.setAttribute('aria-expanded','true');
+  if(!(history.state&&history.state.card))history.pushState({card:slugs},'');
+  fitCard();document.getElementById('cardPanel').scrollIntoView({block:'nearest'});
+}
+function hideCard(){const p=document.getElementById('cardPanel');if(p)p.remove();if(cardBtn())cardBtn().setAttribute('aria-expanded','false');}
+function closeCard(){if(history.state&&history.state.card)history.back();else hideCard();}
+function toggleCard(...slugs){if(document.getElementById('cardPanel'))closeCard();else openCard(slugs);}
+function openCard(slugs){if(slugs.length>1)openHthCard(...slugs);else openPlayerCard(slugs[0]);}
+/* after a step in the history: the card that entry had open, or none */
+function syncCard(){const c=history.state&&history.state.card;if(c)openCard(c);else hideCard();}
+window.addEventListener('resize',fitCard);
 async function downloadCard(){
   const node=document.getElementById('shareCard');
   await document.fonts.ready; await waitImgs(node);

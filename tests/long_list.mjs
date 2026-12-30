@@ -25,4 +25,16 @@ await p.locator('.card').nth(80).scrollIntoViewIfNeeded(); const y = await p.eva
 await p.locator('.card').nth(80).click(); await p.waitForSelector('.phead'); await p.goBack(); await p.waitForSelector('.card'); await p.waitForTimeout(200);
 ok('Back: same rows open, same place', await shown() === 100 && Math.abs(await p.evaluate(() => scrollY) - y) < 3, `${await shown()} ${y}`);
 ok('no sideways scrolling', await p.evaluate(() => document.documentElement.scrollWidth) === 390);
+// the share card opens inside the page, never over it
+const card = () => p.evaluate(() => { const c = document.getElementById('cardPanel'); if (!c) return null; const r = c.getBoundingClientRect();
+  return { inPage: !!c.closest('#view') && getComputedStyle(c).position === 'static', wide: document.documentElement.scrollWidth, h: Math.round(r.height), sc: Math.round(document.getElementById('shareCard').getBoundingClientRect().width) }; });
+for (const [q, what] of [['?p=lebron-james', 'player'], ['?vs=lebron-james,stephen-curry', 'two players']]) {
+  await p.goto(`http://localhost:${srv.address().port}/${q}`); await p.waitForSelector('#cardBtn');
+  await p.click('#cardBtn'); const c = await card();
+  ok(`${what}: the card opens in the page`, c && c.inPage && c.wide === 390 && c.h > 200 && c.sc > 300, JSON.stringify(c));
+  await p.goBack(); await p.waitForTimeout(100);
+  ok(`${what}: Back closes it and stays on the page`, !(await card()) && p.url().endsWith(q) && await p.getAttribute('#cardBtn', 'aria-expanded') === 'false', p.url());
+  await p.goForward(); await p.waitForTimeout(100); ok(`${what}: Forward opens it again`, !!(await card()));
+  await p.click('.cardbar .btn:not(.primary)'); await p.waitForTimeout(100); ok(`${what}: Close shuts it`, !(await card()));
+}
 await b.close(); srv.close(); console.log(bad ? `${bad} FAILED` : 'all tests passed'); process.exit(bad ? 1 : 0);
